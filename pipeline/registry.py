@@ -7,7 +7,7 @@ Privacy rule for this project: the officials file is read only to compute aggreg
 (number of directors, whether every director is a mass-nominee firm). No person's name is
 ever written to an output.
 """
-import csv, os, re, collections, urllib.request
+import csv, os, re, collections, shutil, urllib.request
 
 BASE = "https://www.data.gov.cy/sites/default/files/"
 FILES = {"organisations": "organisations_103.csv", "offices": "registered_office_102.csv", "officials": "organisation_officials_89.csv"}
@@ -47,7 +47,10 @@ def download(folder):
     os.makedirs(folder, exist_ok=True)
     for f in FILES.values():
         print("downloading", f)
-        urllib.request.urlretrieve(BASE + f, os.path.join(folder, f))
+        # data.gov.cy refuses Python's default User-Agent
+        req = urllib.request.Request(BASE + f, headers={"User-Agent": "CyprusTechMap/1.0 (+https://github.com/ZoumpakisDimitris/cyprus-tech-map)"})
+        with urllib.request.urlopen(req, timeout=300) as r, open(os.path.join(folder, f), "wb") as out:
+            shutil.copyfileobj(r, out, 1 << 20)
 
 
 def rows(folder, key):
