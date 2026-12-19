@@ -23,6 +23,7 @@ REPO = os.environ.get("REPO_URL", "https://github.com/OWNER/cyprus-tech-map")
 tiles = [(fmt(H["companies_live"]["value"]), "companies on the map, not closed", H["companies_live"]["definition"]),
          (fmt(H["companies_confirmed_active"]["value"]), "confirmed active in the registry", H["companies_confirmed_active"]["definition"]),
          (fmt(H["registry_tech_named_active"]["value"]), "active registry entities with a tech name", H["registry_tech_named_active"]["definition"]),
+         (f'~{fmt(H["registry_tech_named_operating_estimate"]["value"])}', f'of those estimated to be operating tech companies (95% range {fmt(H["registry_tech_named_operating_estimate"]["range_95"][0])}–{fmt(H["registry_tech_named_operating_estimate"]["range_95"][1])}, random sample of {H["registry_tech_named_operating_estimate"]["sample_size"]})', "Reviewed in a fixed random order; the share found to be real tech businesses, scaled up. Method in docs/METHOD.md."),
          (f'{H["registry_review_coverage"]["value"]*100:.1f}%', "of those reviewed so far", H["registry_review_coverage"]["definition"])]
 tile_html = "".join(f'<div class="tile" title="{d}"><b>{v}</b><span>{l}</span><small>{d}</small></div>' for v, l, d in tiles)
 
@@ -38,7 +39,7 @@ body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:14px
 main{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
 h1{font-size:26px;margin:0}
 .sub{color:var(--muted);margin:6px 0 0;max-width:80ch;line-height:1.5}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
 .tile{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
 .tile b{font-size:28px;font-weight:600;font-variant-numeric:tabular-nums}
 .tile span{font-size:13px}

@@ -14,6 +14,7 @@ The aim is a base layer for the Cypriot tech industry with numbers you can check
 | `data/curated/companies.csv` | The map: one row per company. Name, website, city, district, sector, review state | People, through pull requests |
 | `data/curated/company_entities.csv` | Links from companies to registry entities (exact, close, related) | People |
 | `data/curated/evidence.csv` | Why each company is listed: directory listings, memberships, licences, hiring, web research | People |
+| `data/curated/registry_reviews.csv` | One row per reviewed registry entity: verdict, method, random-sample batch | People |
 | `data/curated/excluded.csv` | Companies and registry entities reviewed and ruled out, with the reason (stops them being re-added) | People |
 | `data/generated/companies.csv` | Curated companies joined with their registry entity: legal name, incorporation date, status, closure year, board size | `pipeline/build.py` |
 | `data/generated/registry_tech_named.csv` | Every registry entity with a tech keyword in its current name, any status (~19.7k) | `pipeline/build.py` |
@@ -24,15 +25,16 @@ Column definitions: [`docs/SCHEMA.md`](docs/SCHEMA.md). How it was built and wha
 
 ## Headline numbers
 
-See `data/generated/metrics.json` for the current values. As of the first release (registry data to 28 Oct 2026):
+See `data/generated/metrics.json` for the current values. As of review batch 1 (Dec 2026; registry data to 28 Oct 2026):
 
 | Metric | Value | Meaning |
 |---|---|---|
-| Companies listed | 1,141 | All-time, excluding rows awaiting review |
-| Listed and not closed | 1,123 | Includes 465 not yet matched to the registry |
-| Confirmed active | 486 | Exact legal-name match to an active entity: a **lower bound** |
+| Companies listed | 1,161 | All-time, excluding rows awaiting review |
+| Listed and not closed | 1,143 | Includes 465 not yet matched to the registry |
+| Confirmed active | 507 | Exact legal-name match to an active entity: a **lower bound** |
 | Active tech-named registry entities | 5,056 | Strong tech keyword in the name: an **upper-bound style** count (many never trade) |
-| Of those, reviewed | 3.9% | The main coverage gap: see "Help wanted" |
+| Of those, operating tech companies (estimate) | ~404 (95%: 160–952) | Random sample of 50 reviewed so far. 44 of the 50 had no findable public presence at all |
+| Of those, reviewed | 7.6% | See "Help wanted" |
 
 The real number of operating tech companies is somewhere between those bounds. Narrowing that range is the main job of this project.
 
@@ -69,7 +71,7 @@ python3 pipeline/site.py && python3 pipeline/sqlite.py
 
 ## Help wanted
 
-1. **Review registry candidates.** 96% of active tech-named entities haven't been reviewed. Take a few from `registry_tech_named.csv` (`keyword=strong`, `status_class=active`, no `company_id`, no `excluded_reason`), check them, and either add the company or add an exclusion.
+1. **Review registry candidates.** 92% of active tech-named entities haven't been reviewed. Reviewing the next ones in the random-sample order narrows the estimate fastest. How to do it: [`CONTRIBUTING.md`](CONTRIBUTING.md).
 2. **Link unmatched companies.** 465 companies have no registry link. `reports/registry_suggestions.csv` has candidates.
 3. **Add missing companies**, with evidence. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 

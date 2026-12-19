@@ -11,12 +11,15 @@ COLS = {
     "company_entities.csv": ["company_id", "registry_no", "registry_type", "link", "primary", "note"],
     "evidence.csv": ["company_id", "date", "kind", "source", "url", "note"],
     "excluded.csv": ["name", "website", "registry_no", "registry_type", "reason"],
+    "registry_reviews.csv": ["registry_no", "registry_type", "reviewed", "verdict", "method", "sample", "url", "note"],
 }
 ENUM = {
     "location_basis": {"", "directory", "registered_office", "evidence"},
     "relevance": {"core", "adjacent"}, "confidence": {"high", "medium", "low"},
     "review": {"hand", "auto", "needs_check", "needs_review"}, "sector_reviewed": {"yes", "no"},
     "registry_type": {"C", "B", "O"}, "link": {"exact", "close", "related"}, "primary": {"yes", "no"},
+    "verdict": {"tech", "tech_microentity", "not_tech", "holding", "no_evidence"},
+    "method": {"name", "directory", "web_search", "github", "map_link", "licence", "maintainer"},
     "kind": {"directory", "membership", "registry", "web_search", "hiring", "github", "licence", "press", "note", "unverified", "maintainer"},
 }
 # Content this project must never publish: third-party directory content and personal data.
@@ -88,6 +91,25 @@ for i, x in enumerate(load("excluded.csv"), 2):
     if not x["reason"].strip(): err(f, i, "reason is empty")
     if x["website"] and x["website"] in webs: err(f, i, f"website '{x['website']}' is both excluded and on the map")
     if x["registry_no"] and (x["registry_no"], x["registry_type"]) in seen: err(f, i, "registry entity is both excluded and linked to a company")
+
+linked_keys = {(e["registry_no"], e["registry_type"]) for e in ent}
+excl_keys = set()
+for x in load("excluded.csv"):
+    if x["registry_no"]: excl_keys.add((x["registry_no"], x["registry_type"]))
+rk = collections.Counter()
+for i, r in enumerate(load("registry_reviews.csv"), 2):
+    f = "registry_reviews.csv"; k = (r["registry_no"], r["registry_type"]); rk[k] += 1
+    if rk[k] > 1: err(f, i, f"entity {k[1]}{k[0]} reviewed twice; update the existing row")
+    if not r["registry_no"].isdigit(): err(f, i, "registry_no must be digits only")
+    if r["registry_type"] not in ENUM["registry_type"]: err(f, i, f"registry_type '{r['registry_type']}' not in C/B/O")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", r["reviewed"]): err(f, i, "reviewed must be YYYY-MM-DD")
+    for c in ("verdict", "method"):
+        if r[c] not in ENUM[c]: err(f, i, f"{c} '{r[c]}' not in {sorted(ENUM[c])}")
+    if r["sample"] and not re.fullmatch(r"s\d+", r["sample"]): err(f, i, "sample must be empty or s1, s2, ...")
+    if r["url"] and not re.match(r"https?://\S+$", r["url"]): err(f, i, "url must start with http(s)://")
+    if r["verdict"] == "tech" and k not in linked_keys: err(f, i, "verdict 'tech' needs a company_entities.csv link to a map company")
+    if r["verdict"] != "tech" and k in linked_keys: err(f, i, f"entity is linked to a map company but verdict is '{r['verdict']}'")
+    if not r["note"].strip(): err(f, i, "note is empty: say what was checked")
 
 if errors:
     print(f"{len(errors)} problem(s):"); print("\n".join(errors[:200])); sys.exit(1)

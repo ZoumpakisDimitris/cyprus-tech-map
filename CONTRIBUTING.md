@@ -16,7 +16,7 @@ Corrections and additions are welcome. Everything goes through pull requests (or
 
 **Link a company to the registry:** add a `company_entities.csv` row. Use `exact` only when the legal name is clearly the brand. Use `related` with a note when it's a group entity or a different legal name confirmed by evidence (an imprint on the company's site, a licence register).
 
-**Review registry candidates:** filter `data/generated/registry_tech_named.csv` to `keyword=strong`, `status_class=active`, empty `company_id` and `excluded_reason`. For each one: if it's a real operating tech company, add it. If it isn't, add an `excluded.csv` row with the registry number and a reason. Both count toward coverage.
+**Review registry candidates:** filter `data/generated/registry_tech_named.csv` to `keyword=strong`, `status_class=active`, empty `company_id`, `excluded_reason` and `review_verdict`. For each one you check, add a row to `registry_reviews.csv` with a verdict, even if you found nothing (`no_evidence`). If it's an operating tech company, also add it to `companies.csv` with a link and evidence. To help the estimate, review the next entities in the random-sample order and set `sample` to the current batch (see `docs/METHOD.md`).
 
 **Fix a sector, city or status:** edit the row, set `sector_reviewed=yes` / `review=hand` as appropriate, and add an evidence row if the change needs one.
 

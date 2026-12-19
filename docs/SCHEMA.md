@@ -47,6 +47,20 @@ A company can have several registered entities (group companies, renamed entitie
 
 Rows reviewed and ruled out. Either `name` (+ `website`) for a brand, or `registry_no` + `registry_type` for a registry entity, plus a `reason`.
 
+## `data/curated/registry_reviews.csv`
+
+One row per registry entity that someone reviewed. This is what review coverage and the random-sample estimate are computed from.
+
+| Column | Values | Meaning |
+|---|---|---|
+| `registry_no`, `registry_type` | | The entity reviewed (unique) |
+| `reviewed` | `YYYY-MM-DD` | |
+| `verdict` | `tech`, `tech_microentity`, `not_tech`, `holding`, `no_evidence` | `tech`: public evidence of an operating tech business; the entity must be linked to a map company. `tech_microentity`: tech activity but a one-person contractor vehicle, kept off the map. `not_tech`: name false positive or non-tech activity (retail, repair, other trades). `holding`: holding/investment vehicle. `no_evidence`: searched, nothing found |
+| `method` | `name`, `directory`, `web_search`, `github`, `map_link`, `licence`, `maintainer` | How the verdict was reached. `name` is only for clear false positives (initials like "A.I.", phrases like "keep it simple") |
+| `sample` | empty or `s1`, `s2`, … | Set when the entity was reviewed as part of the random sample (see METHOD) |
+| `url` | | Main evidence link, if any |
+| `note` | text | What was checked, in your own words |
+
 ## `data/generated/companies.csv`
 
 Every column of the curated file, plus these from the company's primary registry entity:
@@ -75,7 +89,8 @@ Every registry entity (types C, B, O; current name) whose name matches the tech 
 | `keyword` | `strong` (e.g. SOFTWARE, TECHNOLOGY, DIGITAL, ΛΟΓΙΣΜΙΚ), `weak` (e.g. TECH, SYSTEMS, LABS), or `none` (linked from the map only) |
 | `name_family` | Name family for strong matches (Software & IT, Games, …) |
 | `company_id`, `link` | Link to the map, if any |
-| `excluded_reason` | Set if this entity was reviewed and ruled out |
+| `excluded_reason` | Set if this entity was ruled out in `excluded.csv` |
+| `review_verdict`, `review_sample` | From `registry_reviews.csv` |
 
 ## `data/generated/metrics.json`
 

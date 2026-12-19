@@ -43,7 +43,18 @@ Crawlers respected robots.txt and identified themselves. Sites that opt out of A
 | `companies_live` | Listed, primary entity not `closed`, or not matched | Generous current count |
 | `companies_confirmed_active` | Listed, `link=exact`, entity `active` | Lower bound |
 | `registry_tech_named_active` | Active entities with a strong tech keyword in the name | Upper-bound style: many never trade or are holding vehicles, and some real tech firms have no tech word in the name |
-| `registry_review_coverage` | Share of those linked to the map or excluded | How much of the universe has been looked at |
+| `registry_tech_named_operating_estimate` | Random-sample share of active strong tech-named entities with verdict `tech`, times the population, with a 95% Wilson interval | Best current estimate of how many tech-named entities are real operating tech companies |
+| `registry_review_coverage` | Share of those linked to the map, excluded, or with a review row | How much of the universe has been looked at |
+
+## Reviewing registry candidates
+
+Reviews happen in batches. Each batch has three parts:
+
+1. **Name sweep.** Entities whose only tech keyword is a false positive: initials ("A.I. MOTOKINISI", "G.A.I. PAPANICOLAOU BLINDS") or phrases ("KEEP IT SIMPLE", "FIX-IT-ALL"). Verdict `not_tech`, method `name`. Anything ambiguous stays unreviewed.
+2. **Directory matches.** Entities whose name matches a job-portal or directory employer profile with an industry, or a GitHub organisation. Tech ones go on the map with that evidence.
+3. **Random sample.** The next 50 entities in a fixed random order: active strong tech-named entities sorted by SHA-256 of `cytm-sample-v1:` + registration number + type code. Each is searched on the web and gets a verdict, including `no_evidence`. Only these rows (`sample` set) feed the estimate, so the estimate isn't biased by the easy finds in parts 1 and 2. Never skip an entity in the sample order because it looks hard.
+
+Batch 1 (Dec 2026): 111 name false positives; 55 directory matches (20 added to the map, 7 not tech); sample s1 of 50, which found 4 tech (2 already on the map, 1 Cyta product name, 1 new), 2 not tech, and 44 with no findable web presence. The main finding: almost 9 in 10 tech-named registrations have no public footprint at all.
 
 The registry timeline (site charts, `metrics.json → timeline`) counts names, not activity. Naming fashions change: 1980s "electronics" firms were often shops. Recent cohorts look healthier partly because they have had less time to close. Closure spikes follow registry strike-off rounds, not market events.
 

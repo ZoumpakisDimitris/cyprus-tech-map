@@ -3,7 +3,7 @@ import csv, os, sqlite3
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TABLES = {"companies": "data/generated/companies.csv", "company_entities": "data/curated/company_entities.csv",
-          "evidence": "data/curated/evidence.csv", "excluded": "data/curated/excluded.csv",
+          "evidence": "data/curated/evidence.csv", "excluded": "data/curated/excluded.csv", "registry_reviews": "data/curated/registry_reviews.csv",
           "registry_tech_named": "data/generated/registry_tech_named.csv"}
 INTS = {"n_directors", "registry_entities", "evidence_items", "closed_year"}
 os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)

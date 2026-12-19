@@ -40,6 +40,7 @@ def main():
         R.download(a.registry)
 
     companies, links, evidence, excluded = read("companies.csv"), read("company_entities.csv"), read("evidence.csv"), read("excluded.csv")
+    reviews = {(r["registry_no"], r["registry_type"]): r for r in read("registry_reviews.csv")}
     ents, all_by_year, through = R.load(a.registry)
     last_year = int(through[:4])
 
@@ -88,10 +89,12 @@ def main():
         l = linked.get(k)
         uni.append(dict(e, keyword=R.keyword(e["name"]) or "none", name_family=R.family(e["name"]) if R.STRONG.search(e["name"].upper()) else "",
                         n_directors=nd, nominee_board="yes" if nom else "no",
-                        company_id=l["company_id"] if l else "", link=l["link"] if l else "", excluded_reason=excl.get(k, "")))
+                        company_id=l["company_id"] if l else "", link=l["link"] if l else "", excluded_reason=excl.get(k, ""),
+                        review_verdict=reviews[k]["verdict"] if k in reviews else "", review_sample=reviews[k]["sample"] if k in reviews else ""))
     write(os.path.join(GEN, "registry_tech_named.csv"), uni,
           ["registry_no", "registry_type", "name", "incorporated", "registry_status", "status_class", "status_date", "closed_year",
-           "office_district", "keyword", "name_family", "n_directors", "nominee_board", "company_id", "link", "excluded_reason"])
+           "office_district", "keyword", "name_family", "n_directors", "nominee_board", "company_id", "link", "excluded_reason",
+           "review_verdict", "review_sample"])
 
     # ---- suggestions for unlinked companies ----
     # keys: loose company name, and the website's domain stem; matched as a prefix of the registered name
@@ -123,7 +126,17 @@ def main():
     live = [r for r in listed if r["status_class"] != "closed"]
     strong = [u for u in uni if u["keyword"] == "strong"]
     strong_active = [u for u in strong if u["status_class"] == "active"]
-    reviewed = [u for u in strong_active if u["company_id"] or u["excluded_reason"]]
+    reviewed = [u for u in strong_active if u["company_id"] or u["excluded_reason"] or u["review_verdict"]]
+    # random-sample estimate: share of active strong tech-named entities that are operating tech companies
+    samp = [u for u in strong_active if u["review_sample"]]
+    hits = sum(1 for u in samp if u["review_verdict"] == "tech" or (u["company_id"] and not u["review_verdict"]))
+
+    def wilson(x, n, z=1.96):
+        if not n:
+            return (0, 0)
+        p = x / n; d = 1 + z * z / n; c = p + z * z / (2 * n); h = z * ((p * (1 - p) + z * z / (4 * n)) / n) ** 0.5
+        return ((c - h) / d, (c + h) / d)
+    lo, hi = wilson(hits, len(samp))
     cnt = lambda rs, f: dict(collections.Counter(f(r) or "unknown" for r in rs).most_common())
     years = list(range(1980, last_year + 1))
     tn = lambda f: collections.Counter(int(u["incorporated"][:4]) for u in strong if u["incorporated"] and f(u))
@@ -142,8 +155,15 @@ def main():
             "companies_confirmed_active": {"value": sum(1 for r in listed if r.get("registry_link") == "exact" and r["status_class"] == "active"),
                                            "definition": "Listed companies with an exact legal-name match to an active registry entity. Lower bound for active tech companies."},
             "registry_tech_named_active": {"value": len(strong_active), "definition": "Active registry entities whose current name contains a strong tech keyword. Upper-bound style count: many never trade, many are holding vehicles."},
+            "registry_tech_named_operating_estimate": {
+                "value": round(hits / len(samp) * len(strong_active)) if samp else None,
+                "range_95": [round(lo * len(strong_active)), round(hi * len(strong_active))],
+                "sample_size": len(samp), "sample_tech": hits,
+                "definition": "Estimated number of active strong tech-named registry entities that are operating tech companies, from a random sample "
+                              "(entities ordered by SHA-256 of 'cytm-sample-v1:' + registration number + type; batches review the next ones in that order). "
+                              "Range is a 95% Wilson interval. 'Operating' means public evidence of a tech business was found."},
             "registry_review_coverage": {"value": round(len(reviewed) / len(strong_active), 4) if strong_active else 0,
-                                         "definition": "Share of active strong tech-named registry entities that have been reviewed: linked to a map company or excluded with a reason."},
+                                         "definition": "Share of active strong tech-named registry entities that have been reviewed: linked to a map company, excluded, or given a verdict in registry_reviews.csv."},
         },
         "coverage": {
             "registry_linked_exact": sum(1 for r in listed if r.get("registry_link") == "exact"),
@@ -152,6 +172,7 @@ def main():
             "hand_reviewed": sum(1 for r in listed if r["review"] == "hand"),
             "needs_review": len(flat) - len(listed),
             "links_to_missing_entities": len(missing),
+            "registry_reviews_by_verdict": dict(collections.Counter(r["verdict"] for r in reviews.values()).most_common()),
         },
         "breakdowns": {
             "definition": "Counts over live companies (see companies_live).",
