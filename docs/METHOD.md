@@ -73,6 +73,8 @@ Batch 2 (Dec 2026): sample s2, positions 51–100. 1 tech (DvelopNET, a Nicosia 
 
 Batch 3 (Dec 2026): sample s3, positions 101–150. 3 tech: Owlcat Games (already on the map), DigitalMR (AI social listening, Cypriot parent company) and D24 Fintech (blockchain and digital-finance infrastructure), both added. 8 not tech and 3 foreign fund vehicles, all judged by name; 36 with no findable web presence. After 150: 8 tech, so the estimate is ~270 (95%: 138–514). The point estimate has settled between 250 and 400; more batches mainly narrow the range.
 
+Batch 4 (Dec 2026): sample s4, positions 151–200. 3 tech: EPL Technology Frontiers (already on the map), Atozed Software (developer tools) and Redhill Games (Cyprus studio of a Helsinki game developer), both added. 5 not tech and 1 fund vehicle, judged by name; 41 with no findable web presence. Two of those 41 share their name with real app or game studios (HitApps, Kiss My Apps) but no Cyprus operation was found, so they stay `no_evidence`: a matching name alone is not evidence. After 200: 11 tech, so the estimate is ~278 (95%: 157–484).
+
 The registry timeline (site charts, `metrics.json → timeline`) counts names, not activity. Naming fashions change: 1980s "electronics" firms were often shops. Recent cohorts look healthier partly because they have had less time to close. Closure spikes follow registry strike-off rounds, not market events.
 
 ## Known limitations
