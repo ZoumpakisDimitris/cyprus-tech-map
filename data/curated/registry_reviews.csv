@@ -42,7 +42,7 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 471561,C,2026-12-19,no_evidence,web_search,s1,,"No web presence found for the registered name (web search, Dec 2026)"
 480664,C,2026-12-19,no_evidence,web_search,s1,,"No web presence found for the registered name (web search, Dec 2026)"
 483632,C,2026-12-19,no_evidence,web_search,s1,,"No web presence found for the registered name (web search, Dec 2026)"
-484181,C,2026-12-19,tech,web_search,s1,https://github.com/KubeTEE-AI/kubetee-subnet,Name matches the KubeTEE AI open-source project (confidential AI compute); Cyprus link not confirmed
+484181,C,2026-12-19,no_evidence,web_search,s1,,"Shares its name with an open-source AI compute project, but no Cyprus operation was found; a matching name alone is not evidence (re-reviewed Dec 2026)"
 487059,C,2026-12-19,no_evidence,web_search,s1,,"No web presence found for the registered name (web search, Dec 2026)"
 489153,C,2026-12-19,no_evidence,web_search,s1,,"No web presence found for the registered name (web search, Dec 2026)"
 490590,C,2026-12-19,no_evidence,web_search,s1,,"No web presence found for the registered name (web search, Dec 2026)"

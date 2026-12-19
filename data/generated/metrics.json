@@ -4,11 +4,11 @@
  "licence": "CC BY 4.0. Contains data from the Cyprus Registrar of Companies (data.gov.cy dataset 1026, CC BY 4.0).",
  "headline": {
   "companies_listed": {
-   "value": 1166,
+   "value": 1165,
    "definition": "Companies on the map (one row per brand), excluding rows still awaiting review. All-time: closed entities included."
   },
   "companies_live": {
-   "value": 1148,
+   "value": 1147,
    "definition": "Listed companies whose primary registry entity is not closed, plus listed companies not yet matched to the registry."
   },
   "employers_live": {
@@ -20,7 +20,7 @@
    "definition": "Live one-person tech businesses (contractor vehicles). Counted separately from employers."
   },
   "companies_confirmed_active": {
-   "value": 512,
+   "value": 511,
    "definition": "Listed companies with an exact legal-name match to an active registry entity. Lower bound for active tech companies."
   },
   "registry_tech_named_active": {
@@ -28,13 +28,13 @@
    "definition": "Active registry entities whose current name contains a strong tech keyword. Upper-bound style count: many never trade, many are holding vehicles."
   },
   "registry_tech_named_operating_estimate": {
-   "value": 278,
+   "value": 253,
    "range_95": [
-    157,
-    484
+    138,
+    453
    ],
    "sample_size": 200,
-   "sample_tech": 11,
+   "sample_tech": 10,
    "definition": "Estimated number of active strong tech-named registry entities that are operating tech employers, from a random sample (entities ordered by SHA-256 of 'cytm-sample-v1:' + registration number + type; batches review the next ones in that order). Range is a 95% Wilson interval. 'Operating' means public evidence of a tech business was found."
   },
   "registry_tech_named_microentity_estimate": {
@@ -53,16 +53,16 @@
   }
  },
  "coverage": {
-  "registry_linked_exact": 568,
-  "registry_linked_any": 701,
+  "registry_linked_exact": 567,
+  "registry_linked_any": 700,
   "registry_unmatched": 465,
-  "hand_reviewed": 557,
+  "hand_reviewed": 556,
   "needs_review": 77,
   "links_to_missing_entities": 0,
   "registry_reviews_by_verdict": {
-   "no_evidence": 170,
+   "no_evidence": 171,
    "not_tech": 130,
-   "tech": 35,
+   "tech": 34,
    "holding": 4
   }
  },
@@ -70,7 +70,7 @@
   "definition": "Counts over live companies (see companies_live).",
   "scale": {
    "employer": 1068,
-   "unknown": 80
+   "unknown": 79
   },
   "sector": {
    "software": 246,
@@ -79,14 +79,14 @@
    "gaming": 153,
    "adtech": 128,
    "igaming": 63,
-   "ai": 62,
+   "ai": 61,
    "cybersecurity": 44,
    "telecom": 23,
    "hardware": 13,
    "other": 10
   },
   "district": {
-   "Limassol": 519,
+   "Limassol": 518,
    "Nicosia": 451,
    "Larnaca": 87,
    "Paphos": 52,
@@ -94,16 +94,16 @@
    "Famagusta": 8
   },
   "relevance": {
-   "core": 1047,
+   "core": 1046,
    "adjacent": 101
   },
   "confidence": {
    "medium": 955,
    "high": 115,
-   "low": 78
+   "low": 77
   },
   "status_class_all_listed": {
-   "active": 628,
+   "active": 627,
    "unmatched": 465,
    "at_risk": 54,
    "closed": 18,
