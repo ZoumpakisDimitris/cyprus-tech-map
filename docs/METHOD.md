@@ -69,6 +69,8 @@ Reviews happen in batches. Each batch has three parts:
 
 Batch 1 (Dec 2026): 111 name false positives; 55 directory matches (20 added to the map, 7 not tech); sample s1 of 50, which found 4 tech (2 already on the map, 1 Cyta product name, 1 new), 2 not tech, and 44 with no findable web presence. The main finding: almost 9 in 10 tech-named registrations have no public footprint at all.
 
+Batch 2 (Dec 2026): sample s2, positions 51–100. 1 tech (DvelopNET, a Nicosia web design studio, added to the map with scale `unknown`), 49 with no findable web presence. One of the 49 (Praesi Technologies) appears only in a directory listing that names it as the parent of a security-systems installer, which isn't enough to classify it. After 100 sampled entities: 5 tech, so the estimate is ~253 operating tech employers among the 5,056 active tech-named entities (95%: 109–565).
+
 The registry timeline (site charts, `metrics.json → timeline`) counts names, not activity. Naming fashions change: 1980s "electronics" firms were often shops. Recent cohorts look healthier partly because they have had less time to close. Closure spikes follow registry strike-off rounds, not market events.
 
 ## Known limitations

@@ -414,7 +414,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 24818,C,EUREX COMPUTERS LIMITED,1985-07-24,Struck off,closed,2001-09-14,2001,,strong,Electronics & computers,0,no,,,,,
 24821,C,ADA COMPUTER EDUCATION LIMITED,1985-07-26,Strike-off reminder letter sent,at_risk,2026-02-09,,Limassol,strong,Electronics & computers,2,no,,,,,
 24825,C,MANTECH INTERNATIONAL LIMITED,1985-07-27,Struck off,closed,2001-09-14,2001,,weak,,0,no,,,,,
-6416,B,THE MEDIA COMPUTER PRODUCTS,1985-08-01,Active,active,,,Limassol,strong,Electronics & computers,0,no,,,,,
+6416,B,THE MEDIA COMPUTER PRODUCTS,1985-08-01,Active,active,,,Limassol,strong,Electronics & computers,0,no,,,,no_evidence,s2
 443,O,CABALA-TECH LIMITED,1985-08-10,Struck off,closed,1988-06-08,1988,,weak,,0,no,,,,,
 24934,C,F.K.G. TECHNICAL FEATURES LIMITED,1985-08-10,Struck off,closed,2001-09-14,2001,,weak,,0,no,,,,,
 24950,C,AG  MARKETING SYSTEMS LIMITED,1985-08-13,Struck off,closed,2002-01-18,2002,,weak,,0,no,,,,,
@@ -1320,7 +1320,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 58658,C,WELLTECH OILFIELD SERVICES LIMITED,1993-12-01,Struck off,closed,2021-09-24,2021,Limassol,weak,,3,no,,,,,
 58670,C,L & E  TELECOM LIMITED,1993-12-02,Struck off,closed,2003-08-29,2003,Nicosia,strong,Telecom & networks,0,no,,,,,
 58669,C,PROPAK SYSTEMS (CYPRUS) LIMITED,1993-12-02,Struck off,closed,2021-09-24,2021,Nicosia,weak,,2,no,,,,,
-13514,B,ACCODATA COMPUTERS ACCESSORIES,1993-12-03,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,,
+13514,B,ACCODATA COMPUTERS ACCESSORIES,1993-12-03,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,no_evidence,s2
 58754,C,BJ CANADA TECHNICAL SERVICES LIMITED,1993-12-04,Dissolved (voluntary liquidation),closed,2008-12-29,2008,Nicosia,weak,,4,no,,,,,
 58745,C,MAINLAND COMPUTER ACCESSORIES LIMITED,1993-12-06,Struck off,closed,2021-09-24,2021,Nicosia,strong,Electronics & computers,1,no,,,,,
 58735,C,TENDEMCO TECHNOLOGIES LIMITED,1993-12-06,Struck off,closed,2016-01-11,2016,Nicosia,strong,Technology (generic),2,no,,,,,
@@ -1788,7 +1788,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 76564,C,FRENOTECHNIQUES LIMITED,1996-01-16,Strike-off reminder letter sent,at_risk,2026-02-09,,Nicosia,weak,,1,no,,,,,
 76578,C,ANTONIOU TECHNOLOGY LIMITED,1996-01-17,Struck off,closed,2014-09-15,2014,Larnaca,strong,Technology (generic),3,no,,,,,
 15734,B,T & P INFONET COMPUTER INSTITUTE,1996-01-18,Active,active,,,Limassol,strong,Electronics & computers,0,no,,,,,
-15745,B,EXECUTIVE NETWORK,1996-01-23,Active,active,,,Limassol,strong,Telecom & networks,0,no,,,,,
+15745,B,EXECUTIVE NETWORK,1996-01-23,Active,active,,,Limassol,strong,Telecom & networks,0,no,,,,no_evidence,s2
 15746,B,M.K. AVEL COMPUTERS,1996-01-23,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,,
 76725,C,DATA NETWORK ASSOCIATES (CYPRUS) LIMITED,1996-01-29,Struck off,closed,2024-05-31,2024,Limassol,strong,Software & IT,1,no,,,,,
 76718,C,INNOVATECH TECHNOLOGIES LIMITED,1996-01-29,Struck off,closed,2021-08-06,2021,Nicosia,strong,Technology (generic),1,no,,,,,
@@ -2482,7 +2482,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 18567,B,P.Z.H. COMPUTER WORLD,1999-01-19,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,,
 99830,C,CHEMOSET TECHNOLOGIES LIMITED,1999-01-25,Struck off,closed,2005-09-02,2005,Nicosia,strong,Technology (generic),2,no,,,,,
 18587,B,HARMIC ELECTRONIC,1999-01-25,Struck off,closed,2000-10-25,2000,,strong,Electronics & computers,0,no,,,,,
-18583,B,YLATIS COMPUTER SERVICES,1999-01-25,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,,
+18583,B,YLATIS COMPUTER SERVICES,1999-01-25,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,no_evidence,s2
 99841,C,ΣΚΕΔΑΣΗ ΣΥΣΤΗΜΑΤΑ ΠΛΗΡΟΦΟΡΙΚΗΣ ΛΙΜΙΤΕΔ,1999-01-26,Strike-off reminder letter sent,at_risk,2026-02-09,,Nicosia,strong,Software & IT,1,no,,,,,
 99924,C,N.N. ELEVEN STARS VIDEO GAMES LIMITED,1999-01-29,Struck off,closed,2022-08-12,2022,Larnaca,strong,Games,1,no,,,,,
 99940,C,C&M SOUND SYSTEMS LIMITED,1999-02-01,Active,active,,,Nicosia,weak,,1,no,,,,,
@@ -3058,7 +3058,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 20640,B,CYBERIA  CITY,2000-10-16,Active,active,,,Nicosia,strong,Software & IT,0,no,,,,,
 115314,C,INSUMASTER SOFTWARE LIMITED,2000-10-16,Struck off,closed,2021-09-24,2021,Nicosia,strong,Software & IT,1,no,,,,,
 20667,B,E-VISION SOFTWARE,2000-10-18,Active,active,,,Limassol,strong,Software & IT,0,no,,,,,
-20668,B,E-VISION TECHNOLOGY,2000-10-18,Active,active,,,Limassol,strong,Technology (generic),0,no,,,,,
+20668,B,E-VISION TECHNOLOGY,2000-10-18,Active,active,,,Limassol,strong,Technology (generic),0,no,,,,no_evidence,s2
 115401,C,INFOTECH INSTITUTE LIMITED,2000-10-18,Struck off,closed,2014-12-17,2014,Limassol,strong,Software & IT,1,no,,,,,
 115395,C,JOSPEN TECHNOLOGIES LIMITED,2000-10-18,Dissolved (voluntary liquidation),closed,2018-08-10,2018,Larnaca,strong,Technology (generic),2,no,,,,,
 115450,C,KILLIS TELECOMUNICATIONS LIMITED,2000-10-20,Active,active,,,Larnaca,strong,Telecom & networks,2,no,,,,,
@@ -4085,7 +4085,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 137873,C,EBS DATA LIMITED,2003-04-23,Struck off,closed,2016-01-11,2016,Nicosia,strong,Software & IT,2,no,,,,,
 137878,C,ECOSYSTEMS HORTICULTURAL DEVELOPMENT (EHD) LIMITED,2003-04-23,Strike-off reminder letter sent,at_risk,2026-02-09,,Larnaca,weak,,1,no,,,,,
 1762,O,NET FILLERS LIMITED,2003-04-24,Struck off,closed,2008-10-20,2008,Limassol,weak,,1,no,,,,,
-24188,B,DATURA TECHNOLOGIES,2003-04-29,Active,active,,,Nicosia,strong,Technology (generic),0,no,,,,,
+24188,B,DATURA TECHNOLOGIES,2003-04-29,Active,active,,,Nicosia,strong,Technology (generic),0,no,,,,no_evidence,s2
 24201,B,HELLENIC NET-GIFT,2003-04-29,Active,active,,,Nicosia,weak,,0,no,,,,,
 24199,B,HELLENIC NET-LOAN,2003-04-29,Active,active,,,Nicosia,weak,,0,no,,,,,
 24203,B,HELLENIC NET-MALL,2003-04-29,Active,active,,,Nicosia,weak,,0,no,,,,,
@@ -6026,7 +6026,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 206463,C,ADMOTION SYSTEMS (AMS) LIMITED,2007-08-27,Struck off,closed,2021-09-24,2021,Limassol,weak,,1,no,,,,,
 206515,C,SOFTNESS SERVICES LIMITED,2007-08-28,Struck off,closed,2016-01-11,2016,Larnaca,strong,Software & IT,1,no,,,,,
 206571,C,NITERMON TECHNOLOGIES LIMITED,2007-08-29,Struck off,closed,2014-09-15,2014,Nicosia,strong,Technology (generic),1,no,,,,,
-31011,B,PAPADEMETRES PLAN C INFORMATION TECHNOLOGY CONSULTANTS,2007-08-30,Active,active,,,Larnaca,strong,Technology (generic),0,no,,,,,
+31011,B,PAPADEMETRES PLAN C INFORMATION TECHNOLOGY CONSULTANTS,2007-08-30,Active,active,,,Larnaca,strong,Technology (generic),0,no,,,,no_evidence,s2
 2303,O,PRINTED EQUIPMENT & TECHNOLOGIES LIMITED,2007-08-30,Strike-off reminder letter sent,at_risk,,,Larnaca,strong,Technology (generic),1,no,,,,,
 31015,B,COMPUTER TRAINING CENTER LOUIZA LOIZOU,2007-08-31,Active,active,,,Paphos,strong,Electronics & computers,0,no,,,,,
 206811,C,ONISAT ELECTRONICS LIMITED,2007-08-31,Active,active,,,Limassol,strong,Electronics & computers,1,no,,,,,
@@ -6049,10 +6049,10 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 207392,C,ALM TELECOM SERVICES LIMITED,2007-09-07,Struck off,closed,2024-10-18,2024,Limassol,strong,Telecom & networks,1,no,,,,,
 207439,C,COMIT SOLUTIONS LTD,2007-09-07,Active,active,,,Nicosia,none,,2,no,comit-solutions,exact,,,
 207408,C,EVENDER SYSTEMS LIMITED,2007-09-07,Struck off,closed,2021-04-21,2021,Nicosia,weak,,0,no,,,,,
-207503,C,ET ESQUIRE TECHNOLOGIES LTD,2007-09-08,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
+207503,C,ET ESQUIRE TECHNOLOGIES LTD,2007-09-08,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,no_evidence,s2
 207617,C,BARDIER TECHNOLOGIES LIMITED,2007-09-10,Strike-off reminder letter sent,at_risk,2026-02-09,,Nicosia,strong,Technology (generic),3,no,,,,,
 207538,C,BHUJO SYSTEMS LIMITED,2007-09-10,Struck off,closed,2011-09-02,2011,Nicosia,weak,,1,no,,,,,
-207564,C,PENDELSOFT LIMITED,2007-09-10,Active,active,,,Nicosia,strong,Software & IT,2,no,,,,,
+207564,C,PENDELSOFT LIMITED,2007-09-10,Active,active,,,Nicosia,strong,Software & IT,2,no,,,,no_evidence,s2
 31051,B,XENPIL OFFICE TECHNOLOGY SOLUTIONS G.A.,2007-09-10,Struck off,closed,2007-11-30,2007,Nicosia,strong,Technology (generic),0,no,,,,,
 207675,C,DDC TECHNOLOGIES LIMITED,2007-09-11,Struck off,closed,2021-04-21,2021,Nicosia,strong,Technology (generic),0,no,,,,,
 207702,C,QUANTUM DYNAMIC LIMITED,2007-09-11,Struck off,closed,2021-08-06,2021,Nicosia,weak,,2,no,,,,,
@@ -6183,7 +6183,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 214107,C,PAISLEYTECH LIMITED,2007-12-01,Struck off,closed,2015-10-21,2015,Nicosia,weak,,0,no,,,,,
 214224,C,D.K.N. TELECOM LIMITED,2007-12-03,Struck off,closed,2022-08-12,2022,Limassol,strong,Telecom & networks,1,no,,,,,
 214312,C,INT INTERACTIVE PAYMENTS LTD,2007-12-03,Active,active,,,Nicosia,weak,,1,no,,,,,
-31372,B,WE R YOU TECHNOLOGIES,2007-12-03,Active,active,,,Nicosia,strong,Technology (generic),0,no,,,,,
+31372,B,WE R YOU TECHNOLOGIES,2007-12-03,Active,active,,,Nicosia,strong,Technology (generic),0,no,,,,no_evidence,s2
 214476,C,MCMA IT SOLUTIONS LΙΜΙTΕD,2007-12-04,Struck off,closed,2021-06-30,2021,Nicosia,strong,Software & IT,2,no,,,,,
 214630,C,CYBERSOFT PLUS LΙΜΙTΕD,2007-12-05,Struck off,closed,2014-03-12,2014,Nicosia,strong,Software & IT,0,no,,,,,
 214535,C,G.E. GLOBAL ELECTRONIC COMPANY LTD,2007-12-05,Struck off,closed,2021-04-21,2021,Limassol,strong,Electronics & computers,0,no,,,,,
@@ -6347,7 +6347,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 31678,B,CYSILICOTECH,2008-02-25,Active,active,,,Nicosia,weak,,0,no,,,,,
 223862,C,EVANGELOS PAPADOPOULOS SOFTWARE CONSULTANTS LIMITED,2008-02-25,Active,active,,,Limassol,strong,Software & IT,1,no,,,,,
 223997,C,A.C. EYEFUL TECHNOLOGIES LIMITED,2008-02-26,Struck off,closed,2016-01-11,2016,Nicosia,strong,Technology (generic),2,no,,,,,
-31696,B,ADM COMPUTERS IN CLOTHING,2008-02-26,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,,
+31696,B,ADM COMPUTERS IN CLOTHING,2008-02-26,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,no_evidence,s2
 31689,B,PARASKEVAS THEODOROU PARASKEVA TECHNICAL SOLUTIONS TEC. SOL.,2008-02-26,Active,active,,,Famagusta,weak,,0,no,,,,,
 223953,C,PAY4LESS SOLUTIONS LIMITED,2008-02-26,Struck off,closed,2021-06-30,2021,Nicosia,weak,,1,no,,,,,
 224078,C,AVORTECH LIMITED,2008-02-27,Struck off,closed,2018-07-04,2018,Limassol,weak,,1,no,,,,,
@@ -7824,7 +7824,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 279372,C,DIGITAL FOX LTD,2010-12-28,Struck off,closed,2014-09-15,2014,Nicosia,strong,"Digital, web & apps",3,no,,,,,
 279327,C,NET-CUP TECHNOLOGIES LTD,2010-12-28,Struck off,closed,2021-06-30,2021,Limassol,strong,Technology (generic),1,no,,,,,
 279352,C,PRAXEN DEFKALION GREEN TECHNOLOGIES (GLOBAL) LTD,2010-12-28,Struck off,closed,2016-01-11,2016,Limassol,strong,Technology (generic),1,no,,,,,
-35746,B,ΣΩΤΗΡΙΟΥ ΗΛΕΚΤΡΟΝΙΚΗ ΛΑΙΚΗ ΑΓΟΡΑ,2010-12-28,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,,
+35746,B,ΣΩΤΗΡΙΟΥ ΗΛΕΚΤΡΟΝΙΚΗ ΛΑΙΚΗ ΑΓΟΡΑ,2010-12-28,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,no_evidence,s2
 279398,C,ANDRO MED TECH LIMITED,2010-12-29,Struck off,closed,2014-05-09,2014,Larnaca,weak,,2,no,,,,,
 279482,C,A.I. APTECH LTD,2010-12-30,Active,active,,,Limassol,strong,"Crypto, fintech & AI",1,no,,,,,
 35756,B,ΙΔΙΩΤΙΚΟ ΦΡΟΝΤΙΣΤΗΡΙΟ Μ.Τ.LAB,2010-12-30,Active,active,,,Limassol,weak,,0,no,,,,,
@@ -9489,7 +9489,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 335210,C,PTCT TECHNOLOGY LTD,2014-08-26,Struck off,closed,2024-12-13,2024,Nicosia,strong,Technology (generic),2,no,,,,,
 335271,C,MLC SOFT LTD,2014-08-27,Struck off,closed,2016-11-30,2016,Nicosia,strong,Software & IT,1,no,,,,,
 335306,C,ARENA WEB MARKETING AND CONSULTING LIMITED,2014-08-28,Struck off,closed,2021-06-30,2021,Nicosia,strong,"Digital, web & apps",1,no,,,,,
-335329,C,G. AZAR TELECOM & MARKETING LIMITED,2014-08-29,Active,active,,,Nicosia,strong,Telecom & networks,1,no,,,,,
+335329,C,G. AZAR TELECOM & MARKETING LIMITED,2014-08-29,Active,active,,,Nicosia,strong,Telecom & networks,1,no,,,,no_evidence,s2
 335338,C,T.T.S. TECHSURGE TECHNICAL SERVICES AND TRADING LIMITED,2014-08-29,Dissolved (voluntary liquidation),closed,2025-03-12,2025,Nicosia,weak,,2,no,,,,,
 40827,B,MN DRESS CODE,2014-09-01,Active,active,,,Paphos,weak,,0,no,,,,,
 40848,B,H.A SMART TECHNO,2014-09-02,Active,active,,,Nicosia,weak,,0,no,,,,,
@@ -10784,7 +10784,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 363669,C,GALLAKSON SOFTWARE LTD,2016-12-12,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
 363641,C,JIMCHANG TECHNOLOGY COMPANY LIMITED,2016-12-12,Strike-off reminder letter sent,at_risk,2026-02-09,,Famagusta,strong,Technology (generic),1,no,,,,,
 363627,C,MPCY ELECTRONICS SOLUTION LTD,2016-12-12,Strike-off reminder letter sent,at_risk,2026-02-09,,Limassol,strong,Electronics & computers,1,no,,,,,
-363714,C,LAMBDAX SOFTWARE LIMITED,2016-12-13,Active,active,,,Larnaca,strong,Software & IT,1,no,,,,,
+363714,C,LAMBDAX SOFTWARE LIMITED,2016-12-13,Active,active,,,Larnaca,strong,Software & IT,1,no,,,,no_evidence,s2
 363704,C,USL TECHNOLOGIES LIMITED,2016-12-13,Struck off,closed,2021-06-30,2021,Limassol,strong,Technology (generic),1,no,,,,,
 363793,C,E.B.N. DIGITAL MEDIA SERVICES LTD,2016-12-14,Struck off,closed,2024-08-30,2024,Limassol,strong,"Digital, web & apps",0,no,,,,,
 363755,C,MT MEDITECH TRADING LTD,2016-12-14,Active,active,,,Limassol,weak,,1,no,,,,,
@@ -13335,7 +13335,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 413967,C,T.J. FUSION TECH LTD,2020-10-15,Active,active,,,Nicosia,weak,,2,no,,,,,
 414006,C,AA FINTECH BOX LTD,2020-10-16,Strike-off reminder letter sent,at_risk,2026-02-09,,Limassol,strong,"Crypto, fintech & AI",2,no,,,,,
 414021,C,AJ KERENOR SMART LIGHTING LIMITED,2020-10-16,Strike-off reminder letter sent,at_risk,2026-02-09,,Nicosia,weak,,2,no,,,,,
-52232,B,ASTRAPI ELECTRONICS,2020-10-16,Active,active,,,Paphos,strong,Electronics & computers,0,no,,,,,
+52232,B,ASTRAPI ELECTRONICS,2020-10-16,Active,active,,,Paphos,strong,Electronics & computers,0,no,,,,no_evidence,s2
 414013,C,S.J. TECHNOLOGY GALAXY LTD,2020-10-16,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
 414028,C,SINDBAD DIGITAL LTD,2020-10-16,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,,,,,
 414016,C,STORHET TECH LIMITED,2020-10-16,Struck off,closed,2022-12-16,2022,Nicosia,weak,,1,no,,,,,
@@ -13440,7 +13440,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 415547,C,NOVATTI TECH EUROPE LTD,2020-11-21,Active,active,,,Limassol,weak,,2,no,,,,,
 52566,B,C.K. U-TECH,2020-11-23,Active,active,,,Limassol,weak,,0,no,,,,,
 415586,C,DIGITALX21 LIMITED,2020-11-23,Strike-off reminder letter sent,at_risk,2026-02-09,,Nicosia,strong,"Digital, web & apps",1,no,,,,,
-52563,B,L.P.L. TECHNOLOGY,2020-11-23,Active,active,,,Larnaca,strong,Technology (generic),0,no,,,,,
+52563,B,L.P.L. TECHNOLOGY,2020-11-23,Active,active,,,Larnaca,strong,Technology (generic),0,no,,,,no_evidence,s2
 415589,C,OA GAMING LIMITED,2020-11-23,Struck off,closed,2023-09-01,2023,Nicosia,strong,Games,1,no,,,,,
 415590,C,TRID TRINOMIAL TECHNOLOGIES LTD,2020-11-23,Active,active,,,Limassol,strong,Technology (generic),1,no,trid-trinomial-technologies,exact,,,
 415601,C,U.C TECHNOLOGIES LTD,2020-11-23,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
@@ -13465,7 +13465,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 415871,C,NOVUSALPHA LTD,2020-11-30,Strike-off reminder letter sent,at_risk,2026-02-09,,Limassol,none,,1,no,novusalpha,exact,,,
 415875,C,QNOLOGY AI LTD,2020-11-30,Active,active,,,Paphos,strong,"Crypto, fintech & AI",1,no,,,,,
 415934,C,ACT ADVANCED CLADDING TECHNOLOGIES LTD,2020-12-01,Active,active,,,Nicosia,strong,Technology (generic),2,no,,,,,
-415925,C,BOSUN EUROPE TECHNOLOGY LIMITED,2020-12-01,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
+415925,C,BOSUN EUROPE TECHNOLOGY LIMITED,2020-12-01,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,no_evidence,s2
 415951,C,BOWER MED LABS  LTD,2020-12-01,Strike-off reminder letter sent,at_risk,2026-02-09,,Larnaca,weak,,1,no,,,,,
 52627,B,IMAGINATION GAMING CYPRUS,2020-12-01,Active,active,,,Nicosia,strong,Games,0,no,,,,,
 52626,B,INFINIUM LAB,2020-12-01,Struck off,closed,2026-01-09,2026,Limassol,weak,,0,no,,,,,
@@ -13550,13 +13550,13 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 417485,C,MGE EDUTECH SERVICES LIMITED,2021-01-25,Struck off,closed,2025-05-02,2025,Nicosia,weak,,1,no,,,,,
 417554,C,CODE REVOLUTION LIMITED,2021-01-26,Struck off,closed,2023-12-29,2023,Nicosia,weak,,1,no,,,,,
 417570,C,GSOFT DEVELOPMENT LTD,2021-01-26,Active,active,,,Larnaca,strong,Software & IT,1,no,,,,,
-417602,C,DSRPT DIGITAL LTD,2021-01-27,Active,active,,,Nicosia,strong,"Digital, web & apps",1,no,,,,,
+417602,C,DSRPT DIGITAL LTD,2021-01-27,Active,active,,,Nicosia,strong,"Digital, web & apps",1,no,,,,no_evidence,s2
 417576,C,RELIVE HEALTH TECHNOLOGIES LTD,2021-01-27,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
 417620,C,CLOUDWONDER LTD,2021-01-28,Struck off,closed,2025-05-09,2025,Nicosia,strong,"Digital, web & apps",2,no,,,,,
 417637,C,LEEWAY TECHNOLOGY LTD,2021-01-28,Active,active,,,Limassol,strong,Technology (generic),2,no,,,,,
 417632,C,MARIUS NECULAI ECOSYSTEMS LTD,2021-01-28,Active,active,,,Larnaca,weak,,1,no,,,,,
 417638,C,METZ DIGITAL LIMITED,2021-01-28,Strike-off reminder letter sent,at_risk,2026-02-09,,Larnaca,strong,"Digital, web & apps",1,no,,,,,
-417641,C,TCC INDUSTRIAL TECHNOLOGIES (CYPRUS) LIMITED,2021-01-28,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
+417641,C,TCC INDUSTRIAL TECHNOLOGIES (CYPRUS) LIMITED,2021-01-28,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,no_evidence,s2
 417666,C,BGO SOFTWARE ENGINEERING LTD,2021-01-29,Active,active,,,Larnaca,strong,Software & IT,1,no,,,,,
 417665,C,EURO TRADE CONSUMER ELECTRONICS CYPRUS LTD,2021-01-29,Dissolved (voluntary liquidation),closed,2026-06-27,2026,Nicosia,strong,Electronics & computers,3,no,,,,,
 417664,C,REEL TECH LIMITED,2021-01-29,Active,active,,,Nicosia,weak,,2,no,,,,,
@@ -14747,7 +14747,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 434860,C,SOFTILE LIMITED,2022-05-27,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
 434866,C,WA GAMES LIMITED,2022-05-27,Active,active,,,Limassol,strong,Games,1,no,,,,,
 434849,C,WHITE SHARX LIMITED,2022-05-27,Active,active,,,Limassol,none,,2,no,white-sharx,exact,,,
-434905,C,AI DEV LTD,2022-05-30,Active,active,,,Nicosia,strong,"Crypto, fintech & AI",1,no,,,,,
+434905,C,AI DEV LTD,2022-05-30,Active,active,,,Nicosia,strong,"Crypto, fintech & AI",1,no,,,,no_evidence,s2
 434921,C,BYTEBREAK LTD,2022-05-30,Active,active,,,Larnaca,weak,,1,no,,,,,
 434902,C,HORIZON LABS LTD,2022-05-30,Struck off,closed,2025-05-23,2025,Nicosia,weak,,4,no,,,,,
 55659,B,ICT COPPERISLAND SERVICES,2022-05-30,Struck off,closed,2022-06-10,2022,Nicosia,strong,Software & IT,0,no,,,,,
@@ -14858,7 +14858,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 436186,C,W3B LABS LTD,2022-07-06,Strike-off reminder letter sent,at_risk,2026-02-09,,Nicosia,weak,,1,no,,,,,
 436280,C,ALL STAR FINTECH SOLUTIONS LTD,2022-07-07,Strike-off reminder letter sent,at_risk,2026-02-09,,Limassol,strong,"Crypto, fintech & AI",1,no,,,,,
 436255,C,KFTECH LTD,2022-07-07,Active,active,,,Limassol,weak,,1,no,,,,,
-436286,C,REMARKDIGITAL LIMITED,2022-07-07,Active,active,,,Nicosia,strong,"Digital, web & apps",1,no,,,,,
+436286,C,REMARKDIGITAL LIMITED,2022-07-07,Active,active,,,Nicosia,strong,"Digital, web & apps",1,no,,,,no_evidence,s2
 436248,C,SGC SPINTECH LIMITED,2022-07-07,Active,active,,,Nicosia,weak,,1,no,,,,,
 436306,C,BYTEGAP LTD,2022-07-08,Active,active,,,Larnaca,weak,,1,no,,,,,
 436375,C,ADVENT DIGITAL LTD,2022-07-11,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,advent-digital,exact,,,
@@ -15363,7 +15363,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 443505,C,A.I GRAYSTONE ENTERPRISES LIMITED,2023-02-08,Active,active,,,Limassol,strong,"Crypto, fintech & AI",1,no,,,,not_tech,
 443504,C,P.A.D. SPEEDI TECHNOLOGIES LTD,2023-02-08,Struck off,closed,2024-11-22,2024,Larnaca,strong,Technology (generic),2,no,,,,,
 443553,C,PUZZLE CLOUD LTD,2023-02-08,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,,,,,
-443620,C,CODEDCLOUD LTD,2023-02-09,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,,,,,
+443620,C,CODEDCLOUD LTD,2023-02-09,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,,,,no_evidence,s2
 443594,C,COUPLEFISH GAME MEDIA COMPANY LTD,2023-02-09,Strike-off reminder letter sent,at_risk,2026-02-09,,Limassol,strong,Games,1,no,,,,,
 443575,C,MICLOUDSW CYPRUS LIMITED,2023-02-09,Active,active,,,Limassol,strong,"Digital, web & apps",4,no,,,,,
 443588,C,TECHVIEW LTD,2023-02-09,Active,active,,,Nicosia,weak,,1,no,,,,,
@@ -15501,7 +15501,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 445451,C,KIERA UNITED GLOBAL TECH LTD,2023-03-28,Active,active,,,Famagusta,weak,,1,no,,,,,
 445490,C,BLUE.AI HOLDING LIMITED,2023-03-29,Active,active,,,Nicosia,none,"Crypto, fintech & AI",2,no,blue-ai,close,,,
 445476,C,USEVELL LABS LTD,2023-03-29,Active,active,,,Paphos,weak,,1,no,,,,,
-445499,C,VVCP ICT SOLUTIONS LTD,2023-03-29,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
+445499,C,VVCP ICT SOLUTIONS LTD,2023-03-29,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,no_evidence,s2
 445532,C,MODULAR FINTECH LTD,2023-03-30,Active,active,,,Limassol,strong,"Crypto, fintech & AI",1,no,modular-fintech,exact,,,
 445524,C,SMART BARGE CREW LTD,2023-03-30,Strike-off reminder letter sent,at_risk,2026-02-09,,Limassol,weak,,1,no,,,,,
 445615,C,AVTECHNOLOGIES LTD,2023-03-31,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
@@ -15638,7 +15638,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 447239,C,TECHWISER SOLUTIONS LTD,2023-05-18,Strike-off reminder letter sent,at_risk,2026-02-09,,Limassol,weak,,1,no,,,,,
 447213,C,TG CLOUDLAB COMPANY LTD,2023-05-18,Strike-off notice published,at_risk,2026-09-11,,Nicosia,strong,"Digital, web & apps",1,no,,,,,
 447268,C,FINTAKE LTD,2023-05-19,Active,active,,,Limassol,none,,1,no,fintake,exact,,,
-57499,B,DVELOPNET DIGITAL & WEBSITE DESIGN AGENCY M.P,2023-05-22,Active,active,,,Nicosia,strong,"Digital, web & apps",0,no,,,,,
+57499,B,DVELOPNET DIGITAL & WEBSITE DESIGN AGENCY M.P,2023-05-22,Active,active,,,Nicosia,strong,"Digital, web & apps",0,no,dvelopnet,exact,,tech,s2
 447337,C,FIRSTERRA LIMITED,2023-05-22,Strike-off reminder letter sent,at_risk,2026-02-09,,Paphos,none,,1,no,firsterra,exact,,,
 447332,C,OG - TECH AFFILIATE LIMITED,2023-05-22,Strike-off notice published,at_risk,2026-09-11,,Larnaca,weak,,0,no,,,,,
 447329,C,Q INNOVATION LAB LTD,2023-05-22,Struck off,closed,2025-01-10,2025,Paphos,weak,,3,no,,,,,
@@ -16017,7 +16017,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 452243,C,ISLAND RACING TECHNOLOGIES LTD,2023-10-10,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
 452268,C,SMARTSEA LIMITED,2023-10-10,Active,active,,,Limassol,none,,6,no,smartsea,exact,,,
 452353,C,DISSINGER INNOVATION LTD,2023-10-11,Active,active,,,Larnaca,weak,,1,no,,,,,
-452337,C,DLM DIGITAL LABS MEDIA LTD,2023-10-11,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,,,,,
+452337,C,DLM DIGITAL LABS MEDIA LTD,2023-10-11,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,,,,no_evidence,s2
 452354,C,STAR BRIDGE APP LTD,2023-10-11,Active,active,,,Nicosia,strong,"Digital, web & apps",1,no,,,,,
 452306,C,SUNNYCLOUD LTD,2023-10-11,Struck off,closed,2026-08-28,2026,Paphos,strong,"Digital, web & apps",1,no,,,,,
 452414,C,BITRIASOFT SOLUTIONS LTD,2023-10-12,Struck off,closed,2025-06-27,2025,Famagusta,strong,Software & IT,1,no,,,,,
@@ -16335,7 +16335,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 456804,C,TBDG THE BALLOON DEV GROUP LTD,2024-02-26,Active,active,,,Paphos,weak,,1,no,,,,,
 456837,C,A2Z DEV LTD,2024-02-27,Active,active,,,Nicosia,weak,,1,no,,,,,
 456819,C,WISE AMPLIFYING INNOVATIONS LTD,2024-02-27,Active,active,,,Larnaca,weak,,2,no,,,,,
-456878,C,COODEA TECHNOLOGIES LTD,2024-02-28,Active,active,,,Paphos,strong,Technology (generic),2,no,,,,,
+456878,C,COODEA TECHNOLOGIES LTD,2024-02-28,Active,active,,,Paphos,strong,Technology (generic),2,no,,,,no_evidence,s2
 456869,C,CYBERSHIELD CONSULTING LTD,2024-02-28,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
 456875,C,VINCETECH LTD,2024-02-28,Active,active,,,Paphos,weak,,1,no,,,,,
 456944,C,ACCSELLERA LTD,2024-02-29,Active,active,,,Paphos,none,,1,no,accsellera,exact,,,
@@ -16442,7 +16442,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 458134,C,MS.ANDREOU WIDE OPEN CODE LTD,2024-03-27,Active,active,,,Larnaca,weak,,1,no,,,,,
 59009,B,PHOIBOS TECHNOLOGIES,2024-03-27,Struck off,closed,2025-09-26,2025,Nicosia,strong,Technology (generic),0,no,,,,,
 458131,C,SPARKLINK DIGITAL MEDIA LTD,2024-03-27,Struck off,closed,2026-05-22,2026,Famagusta,strong,"Digital, web & apps",1,no,,,,,
-458207,C,ALUDRA GAMES LTD,2024-03-28,Active,active,,,Limassol,strong,Games,1,no,,,,,
+458207,C,ALUDRA GAMES LTD,2024-03-28,Active,active,,,Limassol,strong,Games,1,no,,,,no_evidence,s2
 458157,C,AMASS TECHNOLOGY (EUROPE) LTD,2024-03-28,Struck off,closed,2026-01-30,2026,Nicosia,strong,Technology (generic),2,no,,,,,
 458169,C,B2T TECHNOLOGY LTD,2024-03-28,Active,active,,,Nicosia,strong,Technology (generic),2,no,,,,,
 458173,C,KOTAI TELECOMMUNICATION LIMITED,2024-03-28,Active,active,,,Nicosia,strong,Telecom & networks,1,no,,,,,
@@ -16544,7 +16544,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 459406,C,TECHNOLIGENT LTD,2024-04-27,Active,active,,,Larnaca,weak,,2,no,,,,,
 459425,C,AI STAY FOREVER LIMITED,2024-04-29,Active,active,,,Paphos,strong,"Crypto, fintech & AI",1,no,,,,,
 3685,O,ASEANA TECHNOLOGIES A.S.,2024-04-29,Strike-off reminder letter sent,at_risk,,,Limassol,strong,Technology (generic),1,no,,,,,
-459438,C,ENVOME SOFTWARE LTD,2024-04-29,Active,active,,,Nicosia,strong,Software & IT,2,no,,,,,
+459438,C,ENVOME SOFTWARE LTD,2024-04-29,Active,active,,,Nicosia,strong,Software & IT,2,no,,,,no_evidence,s2
 459441,C,RML TECHHABITAT LTD,2024-04-29,Active,active,,,Limassol,weak,,1,no,,,,,
 459427,C,TENSORRAIL TECHNOLOGIES LTD,2024-04-29,Active,active,,,Limassol,strong,Technology (generic),2,no,,,,,
 459521,C,A & M KALITECHNO LTD,2024-04-30,Active,active,,,Paphos,weak,,1,no,,,,,
@@ -16632,7 +16632,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 460732,C,LDC LEGENDSLAB DIGITAL CREATIONS LTD,2024-05-30,Active,active,,,Limassol,strong,"Digital, web & apps",2,no,,,,,
 460759,C,THERAPNEA LABS PLC,2024-05-30,Active,active,,,Nicosia,weak,,4,no,,,,,
 460823,C,BLOCKSAFE TECHNOLOGIES LIMITED,2024-05-31,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
-460816,C,CLOUDCRAFTERS CONSULTING LTD,2024-05-31,Active,active,,,Limassol,strong,"Digital, web & apps",2,no,,,,,
+460816,C,CLOUDCRAFTERS CONSULTING LTD,2024-05-31,Active,active,,,Limassol,strong,"Digital, web & apps",2,no,,,,no_evidence,s2
 460829,C,ENTEXA SYSTEMS LTD,2024-05-31,Active,active,,,Paphos,weak,,1,no,,,,,
 460814,C,FN TECHNICAL HANDS LTD,2024-05-31,Active,active,,,Larnaca,weak,,1,no,,,,,
 460809,C,G & E CHARALAMBOUS TECH LTD,2024-05-31,Active,active,,,Famagusta,weak,,1,no,,,,,
@@ -16736,7 +16736,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 462018,C,CLOUDFIELD LTD,2024-06-27,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,,,,,
 462036,C,DIVULGETECH LTD,2024-06-27,Active,active,,,Limassol,weak,,1,no,,,,,
 462026,C,FARA.TECH SERVICES LTD,2024-06-27,Active,active,,,Nicosia,weak,,1,no,,,,,
-462057,C,ONSOFT GROUP LTD,2024-06-27,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
+462057,C,ONSOFT GROUP LTD,2024-06-27,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,no_evidence,s2
 59506,B,PP IT SERVICES AND SOLUTIONS CY,2024-06-27,Active,active,,,Nicosia,strong,Software & IT,0,no,,,,,
 462106,C,ASOFT TECHNOLOGY LIMITED,2024-06-28,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
 462123,C,BOLDINNOVATIONS LTD,2024-06-28,Active,active,,,Paphos,weak,,1,no,,,,,
@@ -16757,7 +16757,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 462314,C,ULTRAQUANTUM WEB LTD,2024-07-03,Strike-off notice published,at_risk,2026-09-11,,Paphos,strong,"Digital, web & apps",0,no,,,,,
 462276,C,VELOTECH LTD,2024-07-03,Active,active,,,Famagusta,weak,,1,no,,,,,
 462338,C,CHAR KILN TECHNOLOGY LTD,2024-07-04,Active,active,,,Nicosia,strong,Technology (generic),2,no,,,,,
-462340,C,CODING CREED TECHNOLOGIES LIMITED,2024-07-04,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
+462340,C,CODING CREED TECHNOLOGIES LIMITED,2024-07-04,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,no_evidence,s2
 462331,C,FUNDAY INFORMATION TECHNOLOGY LTD,2024-07-04,Strike-off reminder letter sent,at_risk,,,Nicosia,strong,Technology (generic),1,no,,,,,
 462332,C,MOJIIC AI LTD,2024-07-04,Active,active,,,Limassol,strong,"Crypto, fintech & AI",1,no,,,,,
 462361,C,NEXTSPHERE INNOVATIONS LTD,2024-07-04,Active,active,,,Limassol,weak,,1,no,,,,,
@@ -16801,7 +16801,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 462868,C,CLOUDWAVE SOLUTIONS LTD,2024-07-16,Active,active,,,Nicosia,strong,"Digital, web & apps",1,no,,,,,
 59602,B,PABLITOS NET,2024-07-16,Active,active,,,Famagusta,weak,,0,no,,,,,
 462878,C,TECHVISTA SOLUTIONS LIMITED,2024-07-16,Active,active,,,Limassol,weak,,1,no,,,,,
-462931,C,A.I.A.D.A.C LTD,2024-07-17,Active,active,,,Paphos,strong,"Crypto, fintech & AI",1,no,,,,,
+462931,C,A.I.A.D.A.C LTD,2024-07-17,Active,active,,,Paphos,strong,"Crypto, fintech & AI",1,no,,,,no_evidence,s2
 462916,C,ELEVADO SOFTWARE LTD,2024-07-17,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
 462912,C,FOXHOUND GAMES LIMITED,2024-07-17,Active,active,,,Limassol,strong,Games,2,no,,,,,
 462927,C,INNOVATEWAVE LTD,2024-07-17,Active,active,,,Limassol,weak,,1,no,,,,,
@@ -16893,7 +16893,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 59794,B,DIGITAL T-BAG,2024-08-13,Active,active,,,Nicosia,strong,"Digital, web & apps",0,no,,,,,
 59795,B,S.M.P. CINEMATECHNOSERVICES,2024-08-13,Active,active,,,Nicosia,weak,,0,no,,,,,
 464155,C,SMOOTH SKIN SOLUTIONS BY E.X.N. & A.I. LTD,2024-08-13,Active,active,,,Paphos,strong,"Crypto, fintech & AI",1,no,,,,not_tech,
-464129,C,XTRICO ADVANCED TECHNOLOGIES LTD,2024-08-13,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
+464129,C,XTRICO ADVANCED TECHNOLOGIES LTD,2024-08-13,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,no_evidence,s2
 464211,C,AI SAFARI (CYPRUS) LIMITED,2024-08-14,Active,active,,,Nicosia,strong,"Crypto, fintech & AI",2,no,,,,,
 464180,C,HAUNTED MILL GAMES LTD,2024-08-14,Active,active,,,Nicosia,strong,Games,1,no,,,,,
 464226,C,PAYXL PAYMENT TECHNOLOGIES LTD,2024-08-16,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
@@ -17077,7 +17077,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 466407,C,PITYS.AI LTD,2024-10-16,Active,active,,,Limassol,strong,"Crypto, fintech & AI",2,no,,,,,
 466437,C,RAIDS AI LTD,2024-10-16,Active,active,,,Nicosia,strong,"Crypto, fintech & AI",3,no,raids-ai,exact,,,
 466397,C,W.W.M. AI LABS EUROPE LTD,2024-10-16,Active,active,,,Larnaca,strong,"Crypto, fintech & AI",1,no,,,,,
-60075,B,ZAIB ELECTRONICS,2024-10-16,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,,
+60075,B,ZAIB ELECTRONICS,2024-10-16,Active,active,,,Nicosia,strong,Electronics & computers,0,no,,,,no_evidence,s2
 466472,C,BRAVEFORGE GAMES LTD,2024-10-17,Struck off,closed,2026-05-22,2026,Limassol,strong,Games,2,no,,,,,
 466458,C,DESTINATION ITHACA GAMES LIMITED,2024-10-17,Active,active,,,Larnaca,strong,Games,1,no,,,,,
 466493,C,EMMATECH LIMITED,2024-10-17,Active,active,,,Larnaca,weak,,1,no,,,,,
@@ -17299,7 +17299,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 469286,C,RED PILL AI TECHNOLOGY LTD,2024-12-21,Active,active,,,Famagusta,strong,"Crypto, fintech & AI",1,no,,,,,
 469302,C,THUNDR LABS LTD,2024-12-22,Active,active,,,Paphos,weak,,2,no,,,,,
 60414,B,HEXTECH SOLUTIONS,2024-12-23,Active,active,,,Famagusta,weak,,0,no,,,,,
-469318,C,PEACHPITCH DIGITAL LTD,2024-12-23,Active,active,,,Larnaca,strong,"Digital, web & apps",1,no,,,,,
+469318,C,PEACHPITCH DIGITAL LTD,2024-12-23,Active,active,,,Larnaca,strong,"Digital, web & apps",1,no,,,,no_evidence,s2
 469351,C,LITTAU IT SOFTWARE SOLUTIONS LTD,2024-12-25,Active,active,,,Paphos,strong,Software & IT,1,no,,,,,
 469344,C,TECHNETIUM LTD,2024-12-25,Active,active,,,Limassol,weak,,1,no,,,,,
 469372,C,3A BAYA GAMES PUBLISHING LIMITED,2024-12-26,Active,active,,,Nicosia,strong,Games,1,no,,,,,
@@ -17404,7 +17404,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 470668,C,DAFFI DIGITAL LTD,2025-02-01,Active,active,,,Limassol,strong,"Digital, web & apps",2,no,daffi-digital,exact,,,
 470688,C,ALASIA TECH LTD,2025-02-02,Active,active,,,Nicosia,weak,,1,no,,,,,
 470710,C,VTECHCO LTD,2025-02-02,Active,active,,,Nicosia,weak,,1,no,,,,,
-470716,C,NIMARDI TECHNOLOGIES LIMITED,2025-02-03,Active,active,,,Limassol,strong,Technology (generic),2,no,,,,,
+470716,C,NIMARDI TECHNOLOGIES LIMITED,2025-02-03,Active,active,,,Limassol,strong,Technology (generic),2,no,,,,no_evidence,s2
 470745,C,PAYA LTD,2025-02-03,Active,active,,,Larnaca,weak,,1,no,,,,,
 60611,B,LANITIS TECHHUB,2025-02-04,Active,active,,,Limassol,weak,,0,no,,,,,
 470800,C,N.P. SMART CHOICE LAND LTD,2025-02-04,Active,active,,,Limassol,weak,,1,no,,,,,
@@ -17579,7 +17579,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 472812,C,NETSOLVE TECH LIMITED,2025-03-21,Active,active,,,Larnaca,weak,,1,no,,,,,
 472814,C,QUANTWISE LABS LTD,2025-03-21,Struck off,closed,2026-03-13,2026,Nicosia,weak,,1,no,,,,,
 60903,B,VL DIGITAL MIND FLOW,2025-03-21,Active,active,,,Paphos,strong,"Digital, web & apps",0,no,,,,,
-472878,C,D.S.C. DIGITAL SERVICES CONSULTING LIMITED,2025-03-22,Active,active,,,Larnaca,strong,"Digital, web & apps",2,no,,,,,
+472878,C,D.S.C. DIGITAL SERVICES CONSULTING LIMITED,2025-03-22,Active,active,,,Larnaca,strong,"Digital, web & apps",2,no,,,,no_evidence,s2
 472873,C,LD LUXURY DIGITAL LTD,2025-03-22,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,,,,,
 472872,C,SHY NEWT TECHNOLOGIES LTD,2025-03-22,Active,active,,,Famagusta,strong,Technology (generic),1,no,,,,,
 472924,C,IP QUANTUM LTD,2025-03-24,Active,active,,,Limassol,weak,,1,no,,,,,
@@ -17693,7 +17693,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 474298,C,FUMAI TECHNOLOGY CO LTD,2025-04-23,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
 474302,C,IFIALE INNOVATIONS LTD,2025-04-23,Active,active,,,Nicosia,weak,,1,no,,,,,
 474292,C,SOLIDUS LABS MARKET SURVEILLANCE & INTELLIGENCE LIMITED,2025-04-23,Active,active,,,Nicosia,weak,,1,no,,,,,
-474333,C,KSOFT LTD,2025-04-24,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
+474333,C,KSOFT LTD,2025-04-24,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,no_evidence,s2
 474378,C,JAN FISCHBACH IT SECURITY CONSULTING LTD,2025-04-25,Active,active,,,Paphos,strong,Software & IT,1,no,,,,,
 474371,C,KN DIGITAL COEFFICIENT SOFTWARE LTD,2025-04-25,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,,,,,
 474356,C,MA BESOFT LTD,2025-04-25,Active,active,,,Limassol,strong,Software & IT,1,no,,,,,
@@ -17825,7 +17825,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 476151,C,DIGITALVIBESPHERE LTD,2025-06-05,Active,active,,,Paphos,strong,"Digital, web & apps",1,no,,,,,
 476146,C,INK & PIXELS LTD,2025-06-05,Active,active,,,Nicosia,weak,,1,no,,,,,
 476165,C,MADBRAIN LABS LTD,2025-06-05,Active,active,,,Larnaca,weak,,1,no,,,,,
-476111,C,PHATCAT GAMES LTD,2025-06-05,Active,active,,,Nicosia,strong,Games,1,no,,,,,
+476111,C,PHATCAT GAMES LTD,2025-06-05,Active,active,,,Nicosia,strong,Games,1,no,,,,no_evidence,s2
 476159,C,POMU NETWORK LTD,2025-06-05,Active,active,,,Paphos,strong,Telecom & networks,1,no,,,,,
 476129,C,ROOT SMART SYSTEMS LTD,2025-06-05,Active,active,,,Nicosia,weak,,1,no,,,,,
 476133,C,TINKLES GAMES LTD,2025-06-05,Active,active,,,Paphos,strong,Games,1,no,,,,,
@@ -17941,7 +17941,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 477661,C,ANAI AI LTD,2025-07-07,Active,active,,,Paphos,strong,"Crypto, fintech & AI",1,no,,,,,
 477645,C,MCM DIGITAL PRINTS & SIGNS LTD,2025-07-07,Active,active,,,Nicosia,strong,"Digital, web & apps",1,no,,,,,
 477642,C,P.P. TECHNO MASTER LTD,2025-07-07,Active,active,,,Paphos,weak,,1,no,,,,,
-477644,C,QUANTIHOUSE TECHNOLOGIES LIMITED,2025-07-07,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
+477644,C,QUANTIHOUSE TECHNOLOGIES LIMITED,2025-07-07,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,no_evidence,s2
 477657,C,TECHWALE LTD,2025-07-07,Active,active,,,Limassol,weak,,1,no,,,,,
 477630,C,ZILLATECH LTD,2025-07-07,Active,active,,,Famagusta,weak,,1,no,,,,,
 477673,C,KONNEKTTALEXIO CYPRUS LIMITED,2025-07-08,Active,active,,,Nicosia,none,,2,no,konnekttalexio-cyprus,exact,,,
@@ -18128,7 +18128,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 480282,C,A.A COFFEE FOR LAB CYPRUS LTD,2025-09-05,Active,active,,,Nicosia,weak,,1,no,,,,,
 480280,C,AG VIRELIO INNOVATIONS LTD,2025-09-05,Active,active,,,Paphos,weak,,1,no,,,,,
 480264,C,ALPHABE TECH LTD,2025-09-05,Active,active,,,Larnaca,weak,,2,no,,,,,
-480243,C,ISLAND VALLEY NETWORK LTD,2025-09-05,Active,active,,,Limassol,strong,Telecom & networks,2,no,,,,,
+480243,C,ISLAND VALLEY NETWORK LTD,2025-09-05,Active,active,,,Limassol,strong,Telecom & networks,2,no,,,,no_evidence,s2
 480272,C,QPAY TECH  LTD,2025-09-05,Active,active,,,Limassol,weak,,1,no,,,,,
 480304,C,DIOSKUR IT CONSULTING LTD,2025-09-06,Active,active,,,Larnaca,strong,Software & IT,1,no,,,,,
 480310,C,FINCOHUB SOFTWARE LTD,2025-09-06,Active,active,,,Limassol,strong,Software & IT,1,no,,,,,
@@ -18149,7 +18149,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 480549,C,CODEMANIA LTD,2025-09-10,Active,active,,,Larnaca,weak,,1,no,,,,,
 61740,B,FUMMA DIGITAL ADVERTISING,2025-09-10,Active,active,,,Limassol,strong,"Digital, web & apps",0,no,,,,,
 480515,C,ZOKU SOFTWARE EMEA LTD,2025-09-10,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
-480551,C,INSTASOFT LIMITED,2025-09-11,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
+480551,C,INSTASOFT LIMITED,2025-09-11,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,no_evidence,s2
 480563,C,WORLD AI X VENTURES (EU) LTD,2025-09-11,Active,active,,,Larnaca,strong,"Crypto, fintech & AI",1,no,,,,,
 480561,C,Y-O INNOVATIONS LIMITED,2025-09-11,Active,active,,,Nicosia,weak,,1,no,,,,,
 480579,C,CORENA TELECOMMUNICATIONS LIMITED,2025-09-12,Active,active,,,Nicosia,strong,Telecom & networks,1,no,,,,,
@@ -18246,7 +18246,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 481774,C,PCS DATA AI CY LTD,2025-10-11,Active,active,,,Larnaca,strong,"Crypto, fintech & AI",1,no,,,,,
 481791,C,TECH NATIVE LIMITED,2025-10-12,Active,active,,,Nicosia,weak,,1,no,,,,,
 481851,C,ARTEMIS 3D PRINTING LAB LTD,2025-10-13,Active,active,,,Limassol,weak,,2,no,,,,,
-481811,C,ELIXI TECHNOLOGIES LTD,2025-10-13,Active,active,,,Larnaca,strong,Technology (generic),3,no,,,,,
+481811,C,ELIXI TECHNOLOGIES LTD,2025-10-13,Active,active,,,Larnaca,strong,Technology (generic),3,no,,,,no_evidence,s2
 481802,C,EQUANTIUS LIMITED,2025-10-13,Active,active,,,Limassol,weak,,1,no,,,,,
 481843,C,MEDULLA LABS LIMITED,2025-10-13,Active,active,,,Larnaca,weak,,1,no,,,,,
 481834,C,ONELABEL AI LTD,2025-10-13,Active,active,,,Nicosia,strong,"Crypto, fintech & AI",2,no,,,,,
@@ -18346,7 +18346,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 483159,C,GNOTHI LABS LIMITED,2025-11-07,Active,active,,,Nicosia,weak,,2,no,,,,,
 483171,C,MIPAN TECHNOLOGIES LTD,2025-11-07,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
 483212,C,PIXEL SHIFT STUDIOS LTD,2025-11-07,Active,active,,,Larnaca,weak,,1,no,,,,,
-483138,C,PRAESI TECHNOLOGIES LTD,2025-11-07,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
+483138,C,PRAESI TECHNOLOGIES LTD,2025-11-07,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,no_evidence,s2
 483191,C,SIMPLY GREENER AI LTD,2025-11-07,Active,active,,,Paphos,strong,"Crypto, fintech & AI",1,no,,,,,
 483221,C,AMIONUS TECH LTD,2025-11-08,Active,active,,,Larnaca,weak,,1,no,,,,,
 483251,C,GLAMFLARE. AI LTD,2025-11-08,Active,active,,,Larnaca,strong,"Crypto, fintech & AI",2,no,,,,,
@@ -18456,7 +18456,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 484777,C,HIKARI NEXUS INNOVATIONS LTD,2025-12-05,Active,active,,,Limassol,weak,,1,no,,,,,
 484791,C,INVARA TECH LIMITED,2025-12-05,Active,active,,,Nicosia,weak,,1,no,,,,,
 484781,C,KRUGENER ORTHOTECH LTD,2025-12-05,Active,active,,,Paphos,weak,,1,no,,,,,
-484787,C,NOWORMONDAY TECHNOLOGIES LTD,2025-12-05,Active,active,,,Larnaca,strong,Technology (generic),1,no,,,,,
+484787,C,NOWORMONDAY TECHNOLOGIES LTD,2025-12-05,Active,active,,,Larnaca,strong,Technology (generic),1,no,,,,no_evidence,s2
 484877,C,KALYDU.AI LTD,2025-12-06,Active,active,,,Larnaca,strong,"Crypto, fintech & AI",1,no,,,,,
 484874,C,KREGER ANALYTICS LTD,2025-12-06,Active,active,,,Limassol,weak,,1,no,,,,,
 484907,C,NSR FLIGHTTECH DIAGNOSTICS LTD,2025-12-06,Active,active,,,Paphos,weak,,1,no,,,,,
@@ -18842,7 +18842,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 490194,C,GAMEFLUX SOFTWARE LTD,2026-03-26,Active,active,,,Limassol,strong,Software & IT,1,no,,,,,
 490187,C,HUMAIN TECHNOLOGIES LTD,2026-03-26,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
 490200,C,KREINER TECH SOLUTION LTD,2026-03-26,Active,active,,,Larnaca,weak,,1,no,,,,,
-490273,C,ANTMIC TECHNOLOGY LTD,2026-03-27,Active,active,,,Larnaca,strong,Technology (generic),2,no,,,,,
+490273,C,ANTMIC TECHNOLOGY LTD,2026-03-27,Active,active,,,Larnaca,strong,Technology (generic),2,no,,,,no_evidence,s2
 490226,C,HIDEE TECHNOLOGY LTD,2026-03-27,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
 490248,C,PURELSB DIGITAL STUDIOS LTD,2026-03-27,Active,active,,,Limassol,strong,"Digital, web & apps",1,no,,,,,
 490317,C,3AB TECH LTD,2026-03-28,Active,active,,,Nicosia,weak,,1,no,,,,,
@@ -19072,7 +19072,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 493142,C,ELIONTECH LTD,2026-05-24,Active,active,,,Nicosia,weak,,1,no,,,,,
 493144,C,A.I. IERARCHI LIMITED,2026-05-25,Active,active,,,Nicosia,strong,"Crypto, fintech & AI",1,no,,,,,
 493154,C,CCX TECHNOLOGIES LIMITED,2026-05-25,Active,active,,,Limassol,strong,Technology (generic),1,yes,,,,,
-493164,C,PIXELATED TECHNOLOGIES LIMITED,2026-05-25,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
+493164,C,PIXELATED TECHNOLOGIES LIMITED,2026-05-25,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,no_evidence,s2
 493209,C,ARISTOTECH LTD,2026-05-26,Active,active,,,Larnaca,weak,,1,no,,,,,
 63017,B,FERUZA AI,2026-05-26,Active,active,,,Limassol,strong,"Crypto, fintech & AI",0,no,,,,,
 493206,C,TEL FIRST INNOVATION VOICE & TECHNOLOGY HUB LTD,2026-05-26,Active,active,,,Larnaca,strong,Technology (generic),1,yes,,,,,
@@ -19297,7 +19297,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 495910,C,FARNO DIGITAL LTD,2026-07-18,Active,active,,,Limassol,strong,"Digital, web & apps",2,no,,,,,
 495914,C,NYV DIGITAL LTD,2026-07-18,Active,active,,,Nicosia,strong,"Digital, web & apps",1,no,,,,,
 495932,C,COGNEXA SOFTWARE LIMITED,2026-07-19,Active,active,,,Nicosia,strong,Software & IT,1,no,,,,,
-495928,C,INSUNEX TECHNOLOGIES LTD,2026-07-19,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
+495928,C,INSUNEX TECHNOLOGIES LTD,2026-07-19,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,no_evidence,s2
 495945,C,AI BRIX PRODUCTIVE SOLUTIONS LTD,2026-07-20,Active,active,,,Paphos,strong,"Crypto, fintech & AI",1,no,,,,,
 495964,C,GANSO TECH LTD,2026-07-20,Active,active,,,Limassol,weak,,1,no,,,,,
 495939,C,POSITRONIC ROBOTICS CYPRUS LTD,2026-07-20,Active,active,,,Limassol,strong,Electronics & computers,1,no,,,,,
@@ -19438,7 +19438,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 497685,C,F.N. FACTORY NEW TECHNOLOGIES LTD,2026-09-01,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
 497692,C,GANTRYTECH LTD,2026-09-01,Active,active,,,Paphos,weak,,2,no,,,,,
 497672,C,LABONDE SOFTWARE LTD,2026-09-01,Active,active,,,Paphos,strong,Software & IT,1,no,,,,,
-497645,C,SMYRNA SOFTWARE DEVELOPMENT LTD,2026-09-01,Active,active,,,Limassol,strong,Software & IT,1,no,,,,,
+497645,C,SMYRNA SOFTWARE DEVELOPMENT LTD,2026-09-01,Active,active,,,Limassol,strong,Software & IT,1,no,,,,no_evidence,s2
 497682,C,SUBE TECHNOLOGIES LTD,2026-09-01,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
 497722,C,ASTRAVITA TECHNOLOGIES LTD,2026-09-02,Active,active,,,Limassol,strong,Technology (generic),1,no,,,,,
 497727,C,MIRAIZO TECH LIMITED,2026-09-02,Active,active,,,Nicosia,weak,,1,no,,,,,
@@ -19636,7 +19636,7 @@ registry_no,registry_type,name,incorporated,registry_status,status_class,status_
 499989,C,M.F. GRAVITY UNION TECHNOLOGY CO. LTD,2026-10-17,Active,active,,,Nicosia,strong,Technology (generic),1,no,,,,,
 500003,C,ATLAS REVENUE LAB LTD,2026-10-18,Active,active,,,Larnaca,weak,,1,no,,,,,
 500013,C,AXIS DATA & SCIENCE LTD,2026-10-18,Active,active,,,Larnaca,strong,Software & IT,1,no,,,,,
-499999,C,LIANVERO DIGITAL LTD,2026-10-18,Active,active,,,Nicosia,strong,"Digital, web & apps",1,no,,,,,
+499999,C,LIANVERO DIGITAL LTD,2026-10-18,Active,active,,,Nicosia,strong,"Digital, web & apps",1,no,,,,no_evidence,s2
 63797,B,K.A. PYTHIA WORKS AI DIGITAL SERVICES,2026-10-19,Active,active,,,Nicosia,strong,"Crypto, fintech & AI",0,no,,,,,
 500042,C,REEFER AIR FLOW TECHNOLOGIES LIMITED,2026-10-19,Active,active,,,Limassol,strong,Technology (generic),1,yes,,,,,
 500080,C,SOLUTECH LTD,2026-10-19,Active,active,,,Limassol,weak,,1,no,,,,,

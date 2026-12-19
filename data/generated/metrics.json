@@ -4,11 +4,11 @@
  "licence": "CC BY 4.0. Contains data from the Cyprus Registrar of Companies (data.gov.cy dataset 1026, CC BY 4.0).",
  "headline": {
   "companies_listed": {
-   "value": 1161,
+   "value": 1162,
    "definition": "Companies on the map (one row per brand), excluding rows still awaiting review. All-time: closed entities included."
   },
   "companies_live": {
-   "value": 1143,
+   "value": 1144,
    "definition": "Listed companies whose primary registry entity is not closed, plus listed companies not yet matched to the registry."
   },
   "employers_live": {
@@ -20,7 +20,7 @@
    "definition": "Live one-person tech businesses (contractor vehicles). Counted separately from employers."
   },
   "companies_confirmed_active": {
-   "value": 507,
+   "value": 508,
    "definition": "Listed companies with an exact legal-name match to an active registry entity. Lower bound for active tech companies."
   },
   "registry_tech_named_active": {
@@ -28,51 +28,51 @@
    "definition": "Active registry entities whose current name contains a strong tech keyword. Upper-bound style count: many never trade, many are holding vehicles."
   },
   "registry_tech_named_operating_estimate": {
-   "value": 404,
+   "value": 253,
    "range_95": [
-    160,
-    952
+    109,
+    565
    ],
-   "sample_size": 50,
-   "sample_tech": 4,
+   "sample_size": 100,
+   "sample_tech": 5,
    "definition": "Estimated number of active strong tech-named registry entities that are operating tech employers, from a random sample (entities ordered by SHA-256 of 'cytm-sample-v1:' + registration number + type; batches review the next ones in that order). Range is a 95% Wilson interval. 'Operating' means public evidence of a tech business was found."
   },
   "registry_tech_named_microentity_estimate": {
    "value": 0,
    "range_95": [
     0,
-    361
+    187
    ],
-   "sample_size": 50,
+   "sample_size": 100,
    "sample_microentity": 0,
    "definition": "Same random sample: estimated number of active strong tech-named entities that are one-person tech businesses (contractor vehicles). Undercounted by design: the project does not search by officials' names, which is usually the only way to find them."
   },
   "registry_review_coverage": {
-   "value": 0.0763,
+   "value": 0.0862,
    "definition": "Share of active strong tech-named registry entities that have been reviewed: linked to a map company, excluded, or given a verdict in registry_reviews.csv."
   }
  },
  "coverage": {
-  "registry_linked_exact": 563,
-  "registry_linked_any": 696,
+  "registry_linked_exact": 564,
+  "registry_linked_any": 697,
   "registry_unmatched": 465,
-  "hand_reviewed": 552,
+  "hand_reviewed": 553,
   "needs_review": 77,
   "links_to_missing_entities": 0,
   "registry_reviews_by_verdict": {
    "not_tech": 119,
-   "no_evidence": 44,
-   "tech": 28
+   "no_evidence": 93,
+   "tech": 29
   }
  },
  "breakdowns": {
   "definition": "Counts over live companies (see companies_live).",
   "scale": {
    "employer": 1064,
-   "unknown": 79
+   "unknown": 80
   },
   "sector": {
-   "software": 244,
+   "software": 245,
    "fintech": 204,
    "it-services": 201,
    "gaming": 152,
@@ -86,7 +86,7 @@
   },
   "district": {
    "Limassol": 519,
-   "Nicosia": 446,
+   "Nicosia": 447,
    "Larnaca": 87,
    "Paphos": 52,
    "unknown": 31,
@@ -94,15 +94,15 @@
   },
   "relevance": {
    "core": 1043,
-   "adjacent": 100
+   "adjacent": 101
   },
   "confidence": {
-   "medium": 950,
+   "medium": 951,
    "high": 115,
    "low": 78
   },
   "status_class_all_listed": {
-   "active": 623,
+   "active": 624,
    "unmatched": 465,
    "at_risk": 54,
    "closed": 18,
