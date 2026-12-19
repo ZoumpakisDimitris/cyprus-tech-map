@@ -1,0 +1,5 @@
+.registry
+dist/
+site/
+__pycache__/
+*.pyc

@@ -1,0 +1,28 @@
+name: Add a company
+description: Suggest a tech company in Cyprus that is missing from the map
+labels: [add-company]
+body:
+  - type: input
+    id: name
+    attributes: {label: Company name, description: Brand or trading name}
+    validations: {required: true}
+  - type: input
+    id: website
+    attributes: {label: Website}
+  - type: input
+    id: city
+    attributes: {label: City in Cyprus}
+  - type: dropdown
+    id: sector
+    attributes:
+      label: Sector
+      options: [software, fintech, it-services, gaming, igaming, adtech, ai, cybersecurity, telecom, hardware, other]
+  - type: input
+    id: registry
+    attributes: {label: Registration number (if known), placeholder: "HE 123456"}
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links that show it is a tech company operating in Cyprus (licence register, job posts, product, press, association membership). Your own words please, not pasted descriptions.
+    validations: {required: true}

@@ -1,1 +1,85 @@
-# cyprus-tech-map
+# Cyprus Tech Map
+
+An open dataset of technology companies in Cyprus, linked to the official Registrar of Companies. One row per company (brand). For each one: where it is, what sector it is in, which registered entity it trades through, whether that entity is still active, and the evidence that it is a tech company.
+
+The aim is a base layer for the Cypriot tech industry with numbers you can check and build on: research, journalism, policy work, job hunting, market sizing. Every number comes with its definition and coverage.
+
+**Browse it:** https://zoumpakisdimitris.github.io/cyprus-tech-map/ (search, filters, registry timeline; live once GitHub Pages is enabled).
+**Use it:** the CSVs in `data/`, or the SQLite file attached to each [release](../../releases).
+
+## What's in it
+
+| File | What it is | Edited by |
+|---|---|---|
+| `data/curated/companies.csv` | The map: one row per company. Name, website, city, district, sector, review state | People, through pull requests |
+| `data/curated/company_entities.csv` | Links from companies to registry entities (exact, close, related) | People |
+| `data/curated/evidence.csv` | Why each company is listed: directory listings, memberships, licences, hiring, web research | People |
+| `data/curated/excluded.csv` | Companies and registry entities reviewed and ruled out, with the reason (stops them being re-added) | People |
+| `data/generated/companies.csv` | Curated companies joined with their registry entity: legal name, incorporation date, status, closure year, board size | `pipeline/build.py` |
+| `data/generated/registry_tech_named.csv` | Every registry entity with a tech keyword in its current name, any status (~19.7k) | `pipeline/build.py` |
+| `data/generated/metrics.json` | Headline numbers with definitions, coverage, breakdowns and yearly series | `pipeline/build.py` |
+| `reports/registry_suggestions.csv` | Possible registry entities for companies that have no link yet (work queue) | `pipeline/build.py` |
+
+Column definitions: [`docs/SCHEMA.md`](docs/SCHEMA.md). How it was built and what it can't tell you: [`docs/METHOD.md`](docs/METHOD.md).
+
+## Headline numbers
+
+See `data/generated/metrics.json` for the current values. As of the first release (registry data to 28 Oct 2026):
+
+| Metric | Value | Meaning |
+|---|---|---|
+| Companies listed | 1,141 | All-time, excluding rows awaiting review |
+| Listed and not closed | 1,123 | Includes 465 not yet matched to the registry |
+| Confirmed active | 486 | Exact legal-name match to an active entity: a **lower bound** |
+| Active tech-named registry entities | 5,056 | Strong tech keyword in the name: an **upper-bound style** count (many never trade) |
+| Of those, reviewed | 3.9% | The main coverage gap: see "Help wanted" |
+
+The real number of operating tech companies is somewhere between those bounds. Narrowing that range is the main job of this project.
+
+## Quick start
+
+```python
+import pandas as pd
+c = pd.read_csv("data/generated/companies.csv", dtype=str)
+c[c.status_class == "active"].groupby("sector").size()
+```
+
+```sql
+-- dist/cyprus_tech_map.sqlite from a release
+SELECT district, count(*) FROM companies WHERE status_class = 'active' GROUP BY 1;
+```
+
+## Rebuild
+
+Python 3.10+, no dependencies.
+
+```bash
+python3 pipeline/validate.py
+```
+
+```bash
+python3 pipeline/build.py --download
+```
+
+```bash
+python3 pipeline/site.py && python3 pipeline/sqlite.py
+```
+
+`--download` fetches the registry open data (~240 MB) into `.registry/` (git-ignored). A GitHub Action refreshes the generated files monthly.
+
+## Help wanted
+
+1. **Review registry candidates.** 96% of active tech-named entities haven't been reviewed. Take a few from `registry_tech_named.csv` (`keyword=strong`, `status_class=active`, no `company_id`, no `excluded_reason`), check them, and either add the company or add an exclusion.
+2. **Link unmatched companies.** 465 companies have no registry link. `reports/registry_suggestions.csv` has candidates.
+3. **Add missing companies**, with evidence. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+## Licence
+
+- Data (`data/`, `reports/`): [CC BY 4.0](data/LICENSE.md). Contains data from the Cyprus Registrar of Companies (data.gov.cy dataset 1026, CC BY 4.0).
+- Code (`pipeline/`, site): [MIT](LICENSE).
+
+## What this dataset deliberately leaves out
+
+- **Third-party directory content** (company descriptions, headcount bands, directory categories). Directories were used to *discover* companies; their content is not republished. Evidence rows name the source.
+- **Names of company officials.** The registry publishes them, but this dataset doesn't need them. Only aggregates are published: the number of directors, and whether every director is a mass-nominee firm.
+- **Headcount.** No reliable public source for Cyprus-only headcount exists. Directory figures are usually global group headcount, which overstates Cyprus employment badly.

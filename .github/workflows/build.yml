@@ -1,0 +1,61 @@
+# Monthly (and on every push to main): download the registry, rebuild generated data,
+# commit it if it changed, deploy the site to GitHub Pages, and publish a dated release with the SQLite file.
+name: Build and publish
+on:
+  push:
+    branches: [main]
+    paths: ["data/curated/**", "pipeline/**"]
+  schedule:
+    - cron: "17 4 3 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 pipeline/validate.py
+      - run: python3 pipeline/build.py --download
+      - run: python3 pipeline/site.py
+        env:
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+      - run: python3 pipeline/sqlite.py
+      - name: Commit generated data if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/generated reports
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh generated data (registry to $(python3 -c 'import json;print(json.load(open("data/generated/metrics.json"))["registry_data_through"])'))"
+            git push
+          fi
+      - name: Monthly release
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="data-$(date -u +%Y-%m)"
+          gh release view "$tag" >/dev/null 2>&1 && gh release delete "$tag" -y --cleanup-tag
+          gh release create "$tag" dist/cyprus_tech_map.sqlite data/generated/companies.csv data/generated/registry_tech_named.csv data/generated/metrics.json \
+            --title "Data release $(date -u +%Y-%m)" --notes "Monthly snapshot. See data/generated/metrics.json for headline numbers and coverage."
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

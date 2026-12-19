@@ -1,0 +1,15 @@
+name: Correct or remove a company
+description: Something on the map is wrong, out of date, or should not be listed
+labels: [correction]
+body:
+  - type: input
+    id: id
+    attributes: {label: Company (name or id)}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What is wrong and what should it be?}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Evidence (links)}
