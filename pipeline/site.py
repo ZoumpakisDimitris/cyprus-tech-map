@@ -12,7 +12,7 @@ SECT = {"software": "Software / SaaS", "fintech": "Fintech / crypto", "it-servic
         "adtech": "Adtech / marketing", "ai": "AI / ML", "cybersecurity": "Cybersecurity", "telecom": "Telecom", "hardware": "Hardware", "other": "Other"}
 data = [[r["name"], r["city"], r["district"], SECT.get(r["sector"], r["sector"]), r["relevance"], r["website"], r["status_class"],
          r.get("registry_status", ""), r.get("registry_no", ""), r.get("registry_link", ""), r.get("incorporated", "")[:4], r.get("closed_year", ""),
-         r["confidence"], 1 if r["review"] == "needs_review" else 0, r["id"]] for r in rows]
+         r["confidence"], 1 if r["review"] == "needs_review" else 0, r["id"], r["scale"]] for r in rows]
 T = M["timeline"]; H = M["headline"]
 through = M["registry_data_through"]
 from datetime import date
@@ -20,10 +20,10 @@ th = date.fromisoformat(through).strftime("%-d %b %Y")
 fmt = lambda n: f"{n:,}"
 REPO = os.environ.get("REPO_URL", "https://github.com/OWNER/cyprus-tech-map")
 
-tiles = [(fmt(H["companies_live"]["value"]), "companies on the map, not closed", H["companies_live"]["definition"]),
+tiles = [(fmt(H["employers_live"]["value"]), "tech employers on the map, not closed", f'Plus {fmt(H["microentities_live"]["value"])} one-person companies and {fmt(H["companies_live"]["value"]-H["employers_live"]["value"]-H["microentities_live"]["value"])} not yet classified.'),
          (fmt(H["companies_confirmed_active"]["value"]), "confirmed active in the registry", H["companies_confirmed_active"]["definition"]),
          (fmt(H["registry_tech_named_active"]["value"]), "active registry entities with a tech name", H["registry_tech_named_active"]["definition"]),
-         (f'~{fmt(H["registry_tech_named_operating_estimate"]["value"])}', f'of those estimated to be operating tech companies (95% range {fmt(H["registry_tech_named_operating_estimate"]["range_95"][0])}–{fmt(H["registry_tech_named_operating_estimate"]["range_95"][1])}, random sample of {H["registry_tech_named_operating_estimate"]["sample_size"]})', "Reviewed in a fixed random order; the share found to be real tech businesses, scaled up. Method in docs/METHOD.md."),
+         (f'~{fmt(H["registry_tech_named_operating_estimate"]["value"])}', f'of those estimated to be operating tech employers (95% range {fmt(H["registry_tech_named_operating_estimate"]["range_95"][0])}–{fmt(H["registry_tech_named_operating_estimate"]["range_95"][1])}, random sample of {H["registry_tech_named_operating_estimate"]["sample_size"]})', "Reviewed in a fixed random order; the share found to be real tech businesses, scaled up. Method in docs/METHOD.md."),
          (f'{H["registry_review_coverage"]["value"]*100:.1f}%', "of those reviewed so far", H["registry_review_coverage"]["definition"])]
 tile_html = "".join(f'<div class="tile" title="{d}"><b>{v}</b><span>{l}</span><small>{d}</small></div>' for v, l, d in tiles)
 
@@ -76,6 +76,7 @@ __TLHTML__
 <select id="dis" aria-label="District"></select>
 <select id="st" aria-label="Registry status"><option value="">Any registry status</option><option value="active">Active</option><option value="at_risk">At risk of strike-off</option><option value="winding_up">Winding up</option><option value="closed">Closed</option><option value="unmatched">Not matched to the registry</option></select>
 <label><input id="adj" type="checkbox" checked> Marketing/adtech</label>
+<label><input id="mic" type="checkbox"> One-person companies</label>
 <label><input id="rev" type="checkbox"> Rows awaiting review</label>
 </div>
 <div class="count" id="count"></div>
@@ -96,13 +97,13 @@ function reg(x){const c=x[6];let t=SL[c]||c;if(c==="closed"&&x[11])t+=" "+x[11];
  const sub=x[8]?`No. ${esc(x[8])}${x[9]&&x[9]!=="exact"?" · "+esc(x[9]):""}${x[10]?" · since "+esc(x[10]):""}`:"";
  return `<span class="s-${c}">${esc(t)}</span>${sub?`<small>${sub}</small>`:""}`}
 function render(){
- const q=$("q").value.toLowerCase(),s=$("sec").value,di=$("dis").value,st=$("st").value,adj=$("adj").checked,rv=$("rev").checked;
- const r=D.filter(x=>(rv||!x[13])&&(adj||x[4]!=="adjacent")&&(!s||x[3]===s)&&(!di||(di==="Unknown"?!x[2]:x[2]===di))&&(!st||x[6]===st)&&(!q||(x[0]+" "+x[5]+" "+x[1]).toLowerCase().includes(q)));
+ const q=$("q").value.toLowerCase(),s=$("sec").value,di=$("dis").value,st=$("st").value,adj=$("adj").checked,rv=$("rev").checked,mic=$("mic").checked;
+ const r=D.filter(x=>(rv||!x[13])&&(mic||x[15]!=="microentity")&&(adj||x[4]!=="adjacent")&&(!s||x[3]===s)&&(!di||(di==="Unknown"?!x[2]:x[2]===di))&&(!st||x[6]===st)&&(!q||(x[0]+" "+x[5]+" "+x[1]).toLowerCase().includes(q)));
  $("count").textContent=r.length+" companies match"+(r.length>limit?` · showing ${limit}`:"");
- $("rows").innerHTML=r.slice(0,limit).map(x=>`<tr><td><b>${esc(x[0])}</b>${x[13]?'<span class="flag">Awaiting review</span>':""}</td><td>${esc(x[1]||"-")}</td><td>${esc(x[3])}</td><td>${x[5]?`<a href="https://${esc(x[5])}" target="_blank" rel="noopener nofollow">${esc(x[5])}</a>`:"-"}</td><td>${reg(x)}</td><td><span class="pill ${x[12]}">${x[12]}</span></td></tr>`).join("")||'<tr><td colspan="6">No companies match these filters.</td></tr>';
+ $("rows").innerHTML=r.slice(0,limit).map(x=>`<tr><td><b>${esc(x[0])}</b>${x[13]?'<span class="flag">Awaiting review</span>':""}${x[15]==="microentity"?'<small>One-person company</small>':x[15]==="unknown"?'<small>Size not yet classified</small>':""}</td><td>${esc(x[1]||"-")}</td><td>${esc(x[3])}</td><td>${x[5]?`<a href="https://${esc(x[5])}" target="_blank" rel="noopener nofollow">${esc(x[5])}</a>`:"-"}</td><td>${reg(x)}</td><td><span class="pill ${x[12]}">${x[12]}</span></td></tr>`).join("")||'<tr><td colspan="6">No companies match these filters.</td></tr>';
  $("more").hidden=r.length<=limit;
 }
-["q","sec","dis","st","adj","rev"].forEach(i=>$(i).addEventListener("input",()=>{limit=200;render()}));
+["q","sec","dis","st","adj","rev","mic"].forEach(i=>$(i).addEventListener("input",()=>{limit=200;render()}));
 $("more").addEventListener("click",()=>{limit+=300;render()});
 render();
 __TLJS__

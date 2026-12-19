@@ -11,6 +11,14 @@
    "value": 1143,
    "definition": "Listed companies whose primary registry entity is not closed, plus listed companies not yet matched to the registry."
   },
+  "employers_live": {
+   "value": 1064,
+   "definition": "Live companies with evidence of a team: a company website, job posts, an employer profile, an association membership or a licence. The main figure for 'tech companies'."
+  },
+  "microentities_live": {
+   "value": 0,
+   "definition": "Live one-person tech businesses (contractor vehicles). Counted separately from employers."
+  },
   "companies_confirmed_active": {
    "value": 507,
    "definition": "Listed companies with an exact legal-name match to an active registry entity. Lower bound for active tech companies."
@@ -27,7 +35,17 @@
    ],
    "sample_size": 50,
    "sample_tech": 4,
-   "definition": "Estimated number of active strong tech-named registry entities that are operating tech companies, from a random sample (entities ordered by SHA-256 of 'cytm-sample-v1:' + registration number + type; batches review the next ones in that order). Range is a 95% Wilson interval. 'Operating' means public evidence of a tech business was found."
+   "definition": "Estimated number of active strong tech-named registry entities that are operating tech employers, from a random sample (entities ordered by SHA-256 of 'cytm-sample-v1:' + registration number + type; batches review the next ones in that order). Range is a 95% Wilson interval. 'Operating' means public evidence of a tech business was found."
+  },
+  "registry_tech_named_microentity_estimate": {
+   "value": 0,
+   "range_95": [
+    0,
+    361
+   ],
+   "sample_size": 50,
+   "sample_microentity": 0,
+   "definition": "Same random sample: estimated number of active strong tech-named entities that are one-person tech businesses (contractor vehicles). Undercounted by design: the project does not search by officials' names, which is usually the only way to find them."
   },
   "registry_review_coverage": {
    "value": 0.0763,
@@ -49,6 +67,10 @@
  },
  "breakdowns": {
   "definition": "Counts over live companies (see companies_live).",
+  "scale": {
+   "employer": 1064,
+   "unknown": 79
+  },
   "sector": {
    "software": 244,
    "fintech": 204,

@@ -7,7 +7,7 @@ CUR = os.path.join(ROOT, "data", "curated")
 SECTORS = {"software", "fintech", "it-services", "gaming", "igaming", "adtech", "ai", "cybersecurity", "telecom", "hardware", "other"}
 DISTRICTS = {"", "Nicosia", "Limassol", "Larnaca", "Paphos", "Famagusta"}
 COLS = {
-    "companies.csv": ["id", "name", "website", "city", "location_basis", "district", "sector", "relevance", "confidence", "review", "sector_reviewed", "first_seen"],
+    "companies.csv": ["id", "name", "website", "city", "location_basis", "district", "sector", "relevance", "scale", "confidence", "review", "sector_reviewed", "first_seen"],
     "company_entities.csv": ["company_id", "registry_no", "registry_type", "link", "primary", "note"],
     "evidence.csv": ["company_id", "date", "kind", "source", "url", "note"],
     "excluded.csv": ["name", "website", "registry_no", "registry_type", "reason"],
@@ -15,7 +15,7 @@ COLS = {
 }
 ENUM = {
     "location_basis": {"", "directory", "registered_office", "evidence"},
-    "relevance": {"core", "adjacent"}, "confidence": {"high", "medium", "low"},
+    "relevance": {"core", "adjacent"}, "scale": {"employer", "microentity", "unknown"}, "confidence": {"high", "medium", "low"},
     "review": {"hand", "auto", "needs_check", "needs_review"}, "sector_reviewed": {"yes", "no"},
     "registry_type": {"C", "B", "O"}, "link": {"exact", "close", "related"}, "primary": {"yes", "no"},
     "verdict": {"tech", "tech_microentity", "not_tech", "holding", "no_evidence"},
@@ -54,7 +54,7 @@ for i, c in enumerate(comp, 2):
     if c["sector"] not in SECTORS: err(f, i, f"sector '{c['sector']}' not in {sorted(SECTORS)}")
     if c["district"] not in DISTRICTS: err(f, i, f"district '{c['district']}' not in {sorted(DISTRICTS)}")
     if not re.fullmatch(r"\d{4}-\d{2}", c["first_seen"]): err(f, i, "first_seen must be YYYY-MM")
-    for k in ("location_basis", "relevance", "confidence", "review", "sector_reviewed"):
+    for k in ("location_basis", "relevance", "scale", "confidence", "review", "sector_reviewed"):
         if c[k] not in ENUM[k]: err(f, i, f"{k} '{c[k]}' not in {sorted(ENUM[k])}")
 
 webs = collections.Counter(c["website"] for c in comp if c["website"])
@@ -93,6 +93,8 @@ for i, x in enumerate(load("excluded.csv"), 2):
     if x["registry_no"] and (x["registry_no"], x["registry_type"]) in seen: err(f, i, "registry entity is both excluded and linked to a company")
 
 linked_keys = {(e["registry_no"], e["registry_type"]) for e in ent}
+link_of = {(e["registry_no"], e["registry_type"]): e["company_id"] for e in ent}
+scale_of = {c["id"]: c["scale"] for c in comp}
 excl_keys = set()
 for x in load("excluded.csv"):
     if x["registry_no"]: excl_keys.add((x["registry_no"], x["registry_type"]))
@@ -107,8 +109,11 @@ for i, r in enumerate(load("registry_reviews.csv"), 2):
         if r[c] not in ENUM[c]: err(f, i, f"{c} '{r[c]}' not in {sorted(ENUM[c])}")
     if r["sample"] and not re.fullmatch(r"s\d+", r["sample"]): err(f, i, "sample must be empty or s1, s2, ...")
     if r["url"] and not re.match(r"https?://\S+$", r["url"]): err(f, i, "url must start with http(s)://")
-    if r["verdict"] == "tech" and k not in linked_keys: err(f, i, "verdict 'tech' needs a company_entities.csv link to a map company")
-    if r["verdict"] != "tech" and k in linked_keys: err(f, i, f"entity is linked to a map company but verdict is '{r['verdict']}'")
+    on_map = r["verdict"] in ("tech", "tech_microentity")
+    if on_map and k not in linked_keys: err(f, i, f"verdict '{r['verdict']}' needs a company_entities.csv link to a map company")
+    if not on_map and k in linked_keys: err(f, i, f"entity is linked to a map company but verdict is '{r['verdict']}'")
+    if r["verdict"] == "tech_microentity" and scale_of.get(link_of.get(k)) != "microentity":
+        err(f, i, "verdict 'tech_microentity' needs the linked company to have scale=microentity")
     if not r["note"].strip(): err(f, i, "note is empty: say what was checked")
 
 if errors:

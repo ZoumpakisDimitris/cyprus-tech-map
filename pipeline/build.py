@@ -130,6 +130,7 @@ def main():
     # random-sample estimate: share of active strong tech-named entities that are operating tech companies
     samp = [u for u in strong_active if u["review_sample"]]
     hits = sum(1 for u in samp if u["review_verdict"] == "tech" or (u["company_id"] and not u["review_verdict"]))
+    micro_hits = sum(1 for u in samp if u["review_verdict"] == "tech_microentity")
 
     def wilson(x, n, z=1.96):
         if not n:
@@ -137,6 +138,7 @@ def main():
         p = x / n; d = 1 + z * z / n; c = p + z * z / (2 * n); h = z * ((p * (1 - p) + z * z / (4 * n)) / n) ** 0.5
         return ((c - h) / d, (c + h) / d)
     lo, hi = wilson(hits, len(samp))
+    mlo, mhi = wilson(micro_hits, len(samp))
     cnt = lambda rs, f: dict(collections.Counter(f(r) or "unknown" for r in rs).most_common())
     years = list(range(1980, last_year + 1))
     tn = lambda f: collections.Counter(int(u["incorporated"][:4]) for u in strong if u["incorporated"] and f(u))
@@ -152,6 +154,10 @@ def main():
         "headline": {
             "companies_listed": {"value": len(listed), "definition": "Companies on the map (one row per brand), excluding rows still awaiting review. All-time: closed entities included."},
             "companies_live": {"value": len(live), "definition": "Listed companies whose primary registry entity is not closed, plus listed companies not yet matched to the registry."},
+            "employers_live": {"value": sum(1 for r in live if r["scale"] == "employer"),
+                               "definition": "Live companies with evidence of a team: a company website, job posts, an employer profile, an association membership or a licence. The main figure for 'tech companies'."},
+            "microentities_live": {"value": sum(1 for r in live if r["scale"] == "microentity"),
+                                   "definition": "Live one-person tech businesses (contractor vehicles). Counted separately from employers."},
             "companies_confirmed_active": {"value": sum(1 for r in listed if r.get("registry_link") == "exact" and r["status_class"] == "active"),
                                            "definition": "Listed companies with an exact legal-name match to an active registry entity. Lower bound for active tech companies."},
             "registry_tech_named_active": {"value": len(strong_active), "definition": "Active registry entities whose current name contains a strong tech keyword. Upper-bound style count: many never trade, many are holding vehicles."},
@@ -159,9 +165,15 @@ def main():
                 "value": round(hits / len(samp) * len(strong_active)) if samp else None,
                 "range_95": [round(lo * len(strong_active)), round(hi * len(strong_active))],
                 "sample_size": len(samp), "sample_tech": hits,
-                "definition": "Estimated number of active strong tech-named registry entities that are operating tech companies, from a random sample "
+                "definition": "Estimated number of active strong tech-named registry entities that are operating tech employers, from a random sample "
                               "(entities ordered by SHA-256 of 'cytm-sample-v1:' + registration number + type; batches review the next ones in that order). "
                               "Range is a 95% Wilson interval. 'Operating' means public evidence of a tech business was found."},
+            "registry_tech_named_microentity_estimate": {
+                "value": round(micro_hits / len(samp) * len(strong_active)) if samp else None,
+                "range_95": [round(mlo * len(strong_active)), round(mhi * len(strong_active))],
+                "sample_size": len(samp), "sample_microentity": micro_hits,
+                "definition": "Same random sample: estimated number of active strong tech-named entities that are one-person tech businesses (contractor vehicles). "
+                              "Undercounted by design: the project does not search by officials' names, which is usually the only way to find them."},
             "registry_review_coverage": {"value": round(len(reviewed) / len(strong_active), 4) if strong_active else 0,
                                          "definition": "Share of active strong tech-named registry entities that have been reviewed: linked to a map company, excluded, or given a verdict in registry_reviews.csv."},
         },
@@ -176,6 +188,7 @@ def main():
         },
         "breakdowns": {
             "definition": "Counts over live companies (see companies_live).",
+            "scale": cnt(live, lambda r: r["scale"]),
             "sector": cnt(live, lambda r: r["sector"]), "district": cnt(live, lambda r: r["district"]),
             "relevance": cnt(live, lambda r: r["relevance"]), "confidence": cnt(live, lambda r: r["confidence"]),
             "status_class_all_listed": cnt(listed, lambda r: r["status_class"]),

@@ -14,6 +14,7 @@ All files are UTF-8 CSV with a header row. Empty string means unknown or not app
 | `district` | `Nicosia`, `Limassol`, `Larnaca`, `Paphos`, `Famagusta`, empty | |
 | `sector` | `software`, `fintech`, `it-services`, `gaming`, `igaming`, `adtech`, `ai`, `cybersecurity`, `telecom`, `hardware`, `other` | Primary sector (this project's classification) |
 | `relevance` | `core`, `adjacent` | `adjacent` = digital marketing/agency work that sits at the edge of "tech" |
+| `scale` | `employer`, `microentity`, `unknown` | `employer`: evidence of a team (company website, job posts, employer profile on a job portal, association membership, licence). `microentity`: a one-person tech business, usually a contractor vehicle. `unknown`: not yet classified. Headline counts use employers |
 | `confidence` | `high`, `medium`, `low` | Confidence that this is a real tech company operating in Cyprus |
 | `review` | `hand`, `auto`, `needs_check`, `needs_review` | `hand`: a person checked the row. `auto`: added from a directory by rule, not yet checked. `needs_check`: on the map, but something looks off. `needs_review`: not counted until reviewed |
 | `sector_reviewed` | `yes`, `no` | Whether a person confirmed the sector |
@@ -55,7 +56,7 @@ One row per registry entity that someone reviewed. This is what review coverage 
 |---|---|---|
 | `registry_no`, `registry_type` | | The entity reviewed (unique) |
 | `reviewed` | `YYYY-MM-DD` | |
-| `verdict` | `tech`, `tech_microentity`, `not_tech`, `holding`, `no_evidence` | `tech`: public evidence of an operating tech business; the entity must be linked to a map company. `tech_microentity`: tech activity but a one-person contractor vehicle, kept off the map. `not_tech`: name false positive or non-tech activity (retail, repair, other trades). `holding`: holding/investment vehicle. `no_evidence`: searched, nothing found |
+| `verdict` | `tech`, `tech_microentity`, `not_tech`, `holding`, `no_evidence` | `tech`: public evidence of an operating tech employer; the entity must be linked to a map company. `tech_microentity`: a one-person tech business; it goes on the map with `scale=microentity`. `not_tech`: name false positive or non-tech activity (retail, repair, other trades). `holding`: holding/investment vehicle. `no_evidence`: searched, nothing found |
 | `method` | `name`, `directory`, `web_search`, `github`, `map_link`, `licence`, `maintainer` | How the verdict was reached. `name` is only for clear false positives (initials like "A.I.", phrases like "keep it simple") |
 | `sample` | empty or `s1`, `s2`, … | Set when the entity was reviewed as part of the random sample (see METHOD) |
 | `url` | | Main evidence link, if any |

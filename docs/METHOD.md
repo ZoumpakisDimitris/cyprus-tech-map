@@ -28,6 +28,18 @@ Crawlers respected robots.txt and identified themselves. Sites that opt out of A
 - **Sector** is a single primary label. Rows with `sector_reviewed=no` came from a rule (mapping directory categories to sectors) and are a starting point only.
 - **Review state:** see `review` in [SCHEMA.md](SCHEMA.md). Rows with `review=needs_review` are excluded from every headline number.
 
+## Employers and one-person companies
+
+Cyprus has many one-person companies that bill for IT work (contractor vehicles). They are real tech businesses, but counting them with employers would turn "tech companies" into "anyone with an IT invoice". So every company has a `scale`:
+
+- `employer`: evidence of a team. That means a company website, job posts, an employer profile on a job portal, an association membership, or a regulatory licence (which requires local staff).
+- `microentity`: a one-person tech business. It's on the map, but counted separately and hidden by default on the site.
+- `unknown`: not yet classified (for example, known only from a GitHub organisation or a business-directory listing).
+
+Evidence for a one-person company is usually the person's own profile. This project doesn't publish personal data, so the evidence row says what was found ("individual contractor profile, web search, Dec 2026") with no name and no link. That makes these rows weaker than the rest, and the microentity estimate is an undercount by design, because nobody searches by officials' names.
+
+The first `scale` pass (Dec 2026) used a rule: a website, hiring, a membership, a job-portal employer profile or a directory-sourced web research hit means `employer`. A few were marked by hand (licensed firms, studios with known team size). The rest are `unknown`.
+
 ## Registry matching
 
 - Names are normalised (case, punctuation, LTD/LIMITED/CYPRUS/GROUP/HOLDINGS…) and matched to the current registered names. `exact` means the stricter normalisation matches too. Everything else is `close` until a person confirms it.
@@ -43,7 +55,8 @@ Crawlers respected robots.txt and identified themselves. Sites that opt out of A
 | `companies_live` | Listed, primary entity not `closed`, or not matched | Generous current count |
 | `companies_confirmed_active` | Listed, `link=exact`, entity `active` | Lower bound |
 | `registry_tech_named_active` | Active entities with a strong tech keyword in the name | Upper-bound style: many never trade or are holding vehicles, and some real tech firms have no tech word in the name |
-| `registry_tech_named_operating_estimate` | Random-sample share of active strong tech-named entities with verdict `tech`, times the population, with a 95% Wilson interval | Best current estimate of how many tech-named entities are real operating tech companies |
+| `employers_live` / `microentities_live` | Live companies by `scale` | Main count / separate count |
+| `registry_tech_named_operating_estimate` | Random-sample share of active strong tech-named entities with verdict `tech` (employers), times the population, with a 95% Wilson interval | Best current estimate of how many tech-named entities are real operating tech employers. `registry_tech_named_microentity_estimate` does the same for one-person companies |
 | `registry_review_coverage` | Share of those linked to the map, excluded, or with a review row | How much of the universe has been looked at |
 
 ## Reviewing registry candidates
@@ -70,3 +83,15 @@ The registry timeline (site charts, `metrics.json → timeline`) counts names, n
 - Officials' names are read only to compute counts and are never written out. `pipeline/validate.py` rejects curated columns that suggest personal data or copied descriptions.
 - Some registered names contain a person's name (sole-trader businesses). These are republished as the registry publishes them, under its CC BY 4.0 licence.
 - To have a row corrected or removed, open an issue.
+
+## Reproduce our numbers
+
+Everything except the web-search verdicts can be recomputed from public data with no judgement involved. Python 3.10+, no dependencies.
+
+1. **Registry layer.** `python3 pipeline/build.py --download` downloads the Registrar of Companies open data from data.gov.cy and rebuilds `data/generated/`. With the same registry files you get byte-identical output. The files are replaced over time, so check `registry_data_through` in `metrics.json` against your download. The tech keyword lists and status mapping are in `pipeline/registry.py`.
+2. **Headline numbers.** Every value in `metrics.json → headline` comes with its definition. Each one is a count over `data/generated/companies.csv` or `registry_tech_named.csv` that you can redo in a spreadsheet or SQL (the SQLite file in each release has the same tables).
+3. **The random sample.** `python3 pipeline/sample.py --batch s1` prints the batch in its fixed order (SHA-256 of `cytm-sample-v1:` + registration number + type code). `--check` confirms that no entity was skipped; CI runs it on every change. The order comes from the registration numbers alone, so nobody can choose which entities get sampled.
+4. **The estimate.** Take the sample rows from `registry_reviews.csv` (`sample` set), count verdict `tech`, divide by the sample size, and multiply by `registry_tech_named_active`. The range is a 95% Wilson interval; `wilson()` in `pipeline/build.py` is the whole formula.
+5. **The verdicts themselves.** This is the part that needs judgement. Every row in `registry_reviews.csv` and `evidence.csv` records the method, the date and, where there is one, the URL. To audit it, re-review a few sampled entities yourself (`sample.py --batch s1` gives the list) and compare. A `no_evidence` verdict means a web search on the registered name found nothing on the review date; it can only be checked by searching again. If you disagree with a verdict, open an issue or a PR changing the row, with your evidence.
+
+What you can't reproduce: officials' names, which are used only for the `n_directors` and `nominee_board` aggregates, and only appear in the registry's own officials file. Recomputing those aggregates with `build.py` uses that file directly.
