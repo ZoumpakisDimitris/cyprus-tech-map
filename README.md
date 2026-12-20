@@ -25,17 +25,17 @@ Column definitions: [`docs/SCHEMA.md`](docs/SCHEMA.md). How it was built and wha
 
 ## Headline numbers
 
-See `data/generated/metrics.json` for the current values. As of review batch 8, directory-match pass 2 and linking passes 1–2 (Dec 2026; registry data to 28 Oct 2026):
+See `data/generated/metrics.json` for the current values. As of review batch 9, directory-match pass 2 and linking passes 1–2 (Dec 2026; registry data to 28 Oct 2026):
 
 | Metric | Value | Meaning |
 |---|---|---|
-| Companies listed | 1,192 | All-time, excluding rows awaiting review |
-| Listed and not closed | 1,174 | Includes 352 not yet matched to the registry |
-| Of those, tech employers | 1,087 | Evidence of a team; the main figure. One-person companies are counted separately |
-| Confirmed active | 611 | Exact legal-name match to an active entity: a **lower bound** |
+| Companies listed | 1,195 | All-time, excluding rows awaiting review |
+| Listed and not closed | 1,177 | Includes 352 not yet matched to the registry |
+| Of those, tech employers | 1,089 | Evidence of a team; the main figure. One-person companies are counted separately |
+| Confirmed active | 612 | Exact legal-name match to an active entity: a **lower bound** |
 | Active tech-named registry entities | 5,056 | Strong tech keyword in the name: an **upper-bound style** count (many never trade) |
-| Of those, operating tech employers (estimate) | ~392 (95%: 279–546) | Random sample of 400 reviewed so far. 330 of the 400 had no findable public presence at all |
-| Of those, reviewed | 14.6% | See "Help wanted" |
+| Of those, operating tech employers (estimate) | ~404 (95%: 295–550) | Random sample of 450 reviewed so far. 368 of the 450 had no findable public presence at all |
+| Of those, reviewed | 15.6% | See "Help wanted" |
 
 The real number of operating tech companies is somewhere between those bounds. Narrowing that range is the main job of this project.
 

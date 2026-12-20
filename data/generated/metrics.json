@@ -4,15 +4,15 @@
  "licence": "CC BY 4.0. Contains data from the Cyprus Registrar of Companies (data.gov.cy dataset 1026, CC BY 4.0).",
  "headline": {
   "companies_listed": {
-   "value": 1192,
+   "value": 1195,
    "definition": "Companies on the map (one row per brand), excluding rows still awaiting review. All-time: closed entities included."
   },
   "companies_live": {
-   "value": 1174,
+   "value": 1177,
    "definition": "Listed companies whose primary registry entity is not closed, plus listed companies not yet matched to the registry."
   },
   "employers_live": {
-   "value": 1087,
+   "value": 1089,
    "definition": "Live companies with evidence of a team: a company website, job posts, an employer profile, an association membership or a licence. The main figure for 'tech companies'."
   },
   "microentities_live": {
@@ -20,7 +20,7 @@
    "definition": "Live one-person tech businesses (contractor vehicles). Counted separately from employers."
   },
   "companies_confirmed_active": {
-   "value": 611,
+   "value": 612,
    "definition": "Listed companies with an exact legal-name match to an active registry entity. Lower bound for active tech companies."
   },
   "registry_tech_named_active": {
@@ -28,54 +28,54 @@
    "definition": "Active registry entities whose current name contains a strong tech keyword. Upper-bound style count: many never trade, many are holding vehicles."
   },
   "registry_tech_named_operating_estimate": {
-   "value": 392,
+   "value": 404,
    "range_95": [
-    279,
-    546
+    295,
+    550
    ],
-   "sample_size": 400,
-   "sample_tech": 31,
+   "sample_size": 450,
+   "sample_tech": 36,
    "definition": "Estimated number of active strong tech-named registry entities that are operating tech employers, from a random sample (entities ordered by SHA-256 of 'cytm-sample-v1:' + registration number + type; batches review the next ones in that order). Range is a 95% Wilson interval. 'Operating' means public evidence of a tech business was found."
   },
   "registry_tech_named_microentity_estimate": {
    "value": 0,
    "range_95": [
     0,
-    48
+    43
    ],
-   "sample_size": 400,
+   "sample_size": 450,
    "sample_microentity": 0,
    "definition": "Same random sample: estimated number of active strong tech-named entities that are one-person tech businesses (contractor vehicles). Undercounted by design: the project does not search by officials' names, which is usually the only way to find them."
   },
   "registry_review_coverage": {
-   "value": 0.1458,
+   "value": 0.1555,
    "definition": "Share of active strong tech-named registry entities that have been reviewed: linked to a map company, excluded, or given a verdict in registry_reviews.csv."
   }
  },
  "coverage": {
-  "registry_linked_exact": 677,
-  "registry_linked_any": 840,
+  "registry_linked_exact": 678,
+  "registry_linked_any": 843,
   "registry_unmatched": 352,
-  "hand_reviewed": 584,
+  "hand_reviewed": 587,
   "needs_review": 77,
   "links_to_missing_entities": 0,
   "registry_reviews_by_verdict": {
-   "no_evidence": 330,
-   "not_tech": 143,
-   "tech": 97,
-   "holding": 6
+   "no_evidence": 368,
+   "not_tech": 148,
+   "tech": 102,
+   "holding": 8
   }
  },
  "breakdowns": {
   "definition": "Counts over live companies (see companies_live).",
   "scale": {
-   "employer": 1087,
-   "unknown": 87
+   "employer": 1089,
+   "unknown": 88
   },
   "sector": {
    "software": 262,
-   "fintech": 206,
-   "it-services": 203,
+   "fintech": 207,
+   "it-services": 205,
    "gaming": 154,
    "adtech": 131,
    "igaming": 63,
@@ -86,24 +86,24 @@
    "other": 10
   },
   "district": {
-   "Limassol": 528,
-   "Nicosia": 460,
+   "Limassol": 529,
+   "Nicosia": 461,
    "Larnaca": 93,
-   "Paphos": 53,
+   "Paphos": 54,
    "unknown": 31,
    "Famagusta": 9
   },
   "relevance": {
-   "core": 1067,
+   "core": 1070,
    "adjacent": 107
   },
   "confidence": {
-   "medium": 970,
+   "medium": 973,
    "high": 121,
    "low": 83
   },
   "status_class_all_listed": {
-   "active": 755,
+   "active": 758,
    "unmatched": 352,
    "at_risk": 66,
    "closed": 18,
