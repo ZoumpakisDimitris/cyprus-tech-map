@@ -25,17 +25,17 @@ Column definitions: [`docs/SCHEMA.md`](docs/SCHEMA.md). How it was built and wha
 
 ## Headline numbers
 
-See `data/generated/metrics.json` for the current values. As of review batch 10, directory-match pass 2 and linking passes 1–2 (Dec 2026; registry data to 28 Oct 2026):
+See `data/generated/metrics.json` for the current values. As of review batch 10, directory-match pass 2 and linking passes 1–3 (Dec 2026; registry data to 28 Oct 2026):
 
 | Metric | Value | Meaning |
 |---|---|---|
-| Companies listed | 1,197 | All-time, excluding rows awaiting review |
-| Listed and not closed | 1,179 | Includes 352 not yet matched to the registry |
-| Of those, tech employers | 1,090 | Evidence of a team; the main figure. One-person companies are counted separately |
-| Confirmed active | 614 | Exact legal-name match to an active entity: a **lower bound** |
+| Companies listed | 1,190 | All-time, excluding rows awaiting review |
+| Listed and not closed | 1,172 | Includes 277 not yet matched to the registry |
+| Of those, tech employers | 1,085 | Evidence of a team; the main figure. One-person companies are counted separately |
+| Confirmed active | 630 | Exact legal-name match to an active entity: a **lower bound** |
 | Active tech-named registry entities | 5,056 | Strong tech keyword in the name: an **upper-bound style** count (many never trade) |
-| Of those, operating tech employers (estimate) | ~435 (95%: 326–576) | Random sample of 500 reviewed so far. 408 of the 500 had no findable public presence at all |
-| Of those, reviewed | 16.4% | See "Help wanted" |
+| Of those, operating tech employers (estimate) | ~445 (95%: 335–587) | Random sample of 500 reviewed so far. 407 of the 500 had no findable public presence at all |
+| Of those, reviewed | 16.8% | See "Help wanted" |
 
 The real number of operating tech companies is somewhere between those bounds. Narrowing that range is the main job of this project.
 
@@ -79,7 +79,7 @@ The last command prints the next registry entities to review in the random-sampl
 ## Help wanted
 
 1. **Review registry candidates.** 92% of active tech-named entities haven't been reviewed. Reviewing the next ones in the random-sample order narrows the estimate fastest. How to do it: [`CONTRIBUTING.md`](CONTRIBUTING.md).
-2. **Link unmatched companies.** 352 companies have no registry link. `reports/registry_suggestions.csv` has candidates.
+2. **Link unmatched companies.** 277 companies have no registry link. `reports/registry_suggestions.csv` has candidates.
 3. **Add missing companies**, with evidence. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Licence

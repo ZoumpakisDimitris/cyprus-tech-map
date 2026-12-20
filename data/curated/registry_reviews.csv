@@ -418,7 +418,7 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 343651,C,2026-12-20,no_evidence,web_search,s8,,"No web presence found for the registered name (web search, Dec 2026)"
 345743,C,2026-12-20,not_tech,name,s8,,"Biotechnology, outside the map's scope"
 367440,C,2026-12-19,not_tech,directory,s8,,"Productions company; ""IT"" is part of a phrase"
-378811,C,2026-12-20,no_evidence,web_search,s8,,"No web presence found for the registered name (web search, Dec 2026)"
+378811,C,2026-12-20,tech,map_link,s8,,Corrected in linking pass 3: the registered name spells out a brand already on the map (nextlevel-is)
 381960,C,2026-12-20,tech,map_link,s8,,"Group entity sharing the distinctive brand of a Limassol broker already on the map (fxpro-financial-services); linked as related, its role in the group is unknown"
 384100,C,2026-12-19,not_tech,name,s8,,"Technical education institute; ""A.I.T.E."" is initials"
 387274,C,2026-12-20,not_tech,web_search,s8,https://www.prnewswire.com/in/news-releases/vechain-partners-with-grant-thornton-blockchain-cyprus-to-provide-advanced-blockchain-solutions-828886234.html,"Blockchain advisory and assurance arm of an accounting network; professional services, not a technology company"
