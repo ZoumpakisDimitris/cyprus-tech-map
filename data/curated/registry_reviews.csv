@@ -280,6 +280,7 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 42764,B,2026-12-19,not_tech,name,,,Rental business
 43047,B,2026-12-19,not_tech,name,,,Fashion/style
 43513,B,2026-12-19,not_tech,name,,,Mobile phone repairs
+43662,B,2026-12-20,tech,map_link,,,Already on the map (novel-digital)
 43914,B,2026-12-19,not_tech,name,,,Print shop
 44591,B,2026-12-19,not_tech,name,,,"Repair services (""fix it now"")"
 44883,B,2026-12-19,not_tech,name,,,"Phrase name (""make it extreme""); sports/events"
@@ -328,15 +329,23 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 251564,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/modecsoft/,"Employer profile on kariera.com.cy, industry: Computer Science"
 256223,C,2026-12-19,not_tech,name,,,Medical/surgery institute
 266596,C,2026-12-19,not_tech,name,,,"Organic food/agriculture (""Bioland"")"
+277148,C,2026-12-20,tech,map_link,,,Already on the map (masari-payments)
+279641,C,2026-12-20,tech,map_link,,,Already on the map (depi-spectrum)
 297348,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/unitech-technology-d-m-ltd/,"Employer profile on kariera.com.cy, industry: IT"
+298153,C,2026-12-20,tech,map_link,,,Already on the map (additess)
 326373,C,2026-12-19,not_tech,name,,,Company named with initials P.A.I.
 327999,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/navarino-technology-cy-ltd/,"Employer profile on kariera.com.cy, industries: IT - Programming, Shipping"
 328428,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/cytechnology-ltd/,"Employer profile on kariera.com.cy, industry: Computer Science"
 344672,C,2026-12-20,tech,directory,,https://www.crunchbase.com/organization/wisebits,"International IT group headquartered in Limassol, with teams in Cyprus, Spain and Canada"
 346566,C,2026-12-20,tech,directory,,https://www.devex.com/organizations/agilis-sa-statistics-and-informatics-99448,"Statistics and information-engineering consultancy for statistical offices and international organisations, with offices in Cyprus and Athens"
+354034,C,2026-12-20,tech,map_link,,,Already on the map (sofrosin)
+364299,C,2026-12-20,tech,map_link,,,Already on the map (antelope)
+364361,C,2026-12-20,tech,map_link,,,Already on the map (softwarecy)
 367367,C,2026-12-19,not_tech,name,,,"Landscaping (""dig it"")"
 367440,C,2026-12-19,not_tech,directory,,,"Productions company; ""IT"" is part of a phrase"
+371349,C,2026-12-20,tech,map_link,,,Already on the map (simplex-cyprus)
 374629,C,2026-12-19,not_tech,name,,,"Plant-scape (landscaping); ""M.A.I."" is initials"
+375845,C,2026-12-20,tech,map_link,,,Already on the map (tycron)
 376463,C,2026-12-19,not_tech,name,,,"Education institute; ""A.I.M.Y"" is initials"
 376544,C,2026-12-19,not_tech,name,,,"Phrase name (""make it extreme""); sports/events"
 376776,C,2026-12-19,not_tech,name,,,Enterprises named with initials F.A.I.G.
@@ -345,39 +354,64 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 384100,C,2026-12-19,not_tech,name,,,"Technical education institute; ""A.I.T.E."" is initials"
 384880,C,2026-12-20,tech,directory,,https://www.cbn.com.cy/article/132647,Laboratory automation and robotics for the life sciences; product development funded by the Research and Innovation Foundation
 389898,C,2026-12-19,not_tech,name,,,"Phrase name (""it starts with you"")"
+391055,C,2026-12-20,tech,map_link,,,Already on the map (sonderads)
 392716,C,2026-12-19,not_tech,name,,,"Phrase name (""make it with meraki"")"
+394172,C,2026-12-20,tech,map_link,,,Already on the map (murka)
 401920,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/digital-marmalade-cy-ltd/,"Employer profile on kariera.com.cy, industry: Computer Science"
 402267,C,2026-12-19,not_tech,name,,,"Petroleum company; ""A.I"" is initials"
+402894,C,2026-12-20,tech,map_link,,,Already on the map (fountech)
+403201,C,2026-12-20,tech,map_link,,,Already on the map (pine-software)
+407049,C,2026-12-20,tech,map_link,,,Already on the map (freeway-games)
+408621,C,2026-12-20,tech,map_link,,,Already on the map (liquinix)
+408974,C,2026-12-20,tech,map_link,,,Already on the map (pay-com)
 409039,C,2026-12-19,tech,github,,https://github.com/WL-Games-LTD,GitHub organisation under the registered name
+409767,C,2026-12-20,tech,map_link,,,Already on the map (intellar)
+412433,C,2026-12-20,tech,map_link,,,Already on the map (pale-blue)
 414470,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/vaku-apps-ltd/,"Employer profile on kariera.com.cy, industry: IT"
 414801,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/plum-fintech/,"Employer profile on kariera.com.cy, industry: Finance; fintech in the registered name"
 416185,C,2026-12-19,not_tech,name,,,"Phrase name (""let it be"")"
+417249,C,2026-12-20,tech,map_link,,,Already on the map (bullettech)
 420462,C,2026-12-19,not_tech,name,,,Enterprises named with initials A.I.R.A.
 421569,C,2026-12-19,not_tech,directory,,,"Glass and metal works (Metalco), not tech"
 422716,C,2026-12-19,not_tech,name,,,"Grooming (""keep it handsome"")"
+426025,C,2026-12-20,tech,map_link,,,Already on the map (canary-labs)
 430065,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/datatorque-ltd/,"Employer profile on kariera.com.cy, industry: IT"
 430996,C,2026-12-19,not_tech,directory,,,Environmental consultancy (ergodotisi.com industry: Environment)
+432756,C,2026-12-20,tech,map_link,,,Already on the map (technorion)
 432888,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/ulisses-digital-ltd/,"Employer profile on kariera.com.cy, industry: Marketing / PR / Social Media"
+434308,C,2026-12-20,tech,map_link,,,Already on the map (bolsterup-ai)
 434999,C,2026-12-19,not_tech,name,,,Marzipan/confectionery
+436306,C,2026-12-20,tech,map_link,,,Already on the map (bytegap-app-development)
 438993,C,2026-12-19,not_tech,name,,,"English-language private institute; ""A.I."" is initials"
+439349,C,2026-12-20,tech,map_link,,,Already on the map (angle-agency-apple-ads-aso-google-ads-for-ios)
 440025,C,2026-12-19,not_tech,name,,,"Initials A.I.; ""greenfield solution"" (non-tech)"
 440148,C,2026-12-20,tech,directory,,https://kariera.com.cy/employers/ponytech-ltd/,Employer profile on kariera.com.cy as a software developer; games company in Limassol
 441764,C,2026-12-19,not_tech,name,,,"Phrase name (""you name it"")"
 443394,C,2026-12-19,not_tech,name,,,Triathlon centre
 443505,C,2026-12-19,not_tech,name,,,"Enterprises; ""A.I"" is initials"
+444829,C,2026-12-20,tech,map_link,,,Already on the map (claimr)
 446396,C,2026-12-19,not_tech,name,,,"Phrase name (""consider it done"") services"
+447667,C,2026-12-20,tech,map_link,,,Already on the map (turing-cyber)
 449923,C,2026-12-19,not_tech,name,,,"Phrase name (""make it count"")"
 450069,C,2026-12-19,not_tech,name,,,"""Coral Elaia"" (property/olive); ""A.I."" is initials"
+451335,C,2026-12-20,tech,map_link,,,Already on the map (outframe)
 451349,C,2026-12-19,not_tech,name,,,"Assets company; ""N.A.I.S."" is initials"
 451534,C,2026-12-19,not_tech,name,,,"Bags (""bag it"")"
 453179,C,2026-12-19,not_tech,name,,,"Handyman (""fix-it-all"")"
+456264,C,2026-12-20,tech,map_link,,,Already on the map (crada-io)
+457520,C,2026-12-20,tech,map_link,,,Already on the map (xp-card)
 462526,C,2026-12-19,not_tech,name,,,"Home solutions; ""A.I."" is initials"
+462968,C,2026-12-20,tech,map_link,,,Already on the map (megafair-games)
+463464,C,2026-12-20,tech,map_link,,,Already on the map (quantango-tech)
+463995,C,2026-12-20,tech,map_link,,,Already on the map (cleedee)
 464155,C,2026-12-19,not_tech,name,,,"Skin care; ""A.I."" is initials"
 464320,C,2026-12-19,not_tech,name,,,Phrase name (music/entertainment)
 465885,C,2026-12-19,not_tech,name,,,"Phrase name (""just mix it"")"
 468700,C,2026-12-19,not_tech,name,,,Dairy company
 476456,C,2026-12-19,not_tech,name,,,"Facility management; ""L-IT"" is a brand prefix"
+477532,C,2026-12-20,tech,map_link,,,Already on the map (paysonix)
 478926,C,2026-12-19,not_tech,name,,,"Cleaning company; ""L-IT"" is a brand prefix"
+480563,C,2026-12-20,tech,map_link,,,Already on the map (world-ai-x)
 485193,C,2026-12-19,not_tech,name,,,"Phrase name (""boot it out"")"
 488512,C,2026-12-19,not_tech,name,,,"Phrase name (""make it ..."")"
 488748,C,2026-12-19,not_tech,name,,,"Phrase name (""earn it"")"
