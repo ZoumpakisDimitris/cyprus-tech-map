@@ -75,6 +75,8 @@ Batch 3 (Dec 2026): sample s3, positions 101–150. 3 tech: Owlcat Games (alread
 
 Batch 4 (Dec 2026): sample s4, positions 151–200. 3 tech: EPL Technology Frontiers (already on the map), Atozed Software (developer tools) and Redhill Games (Cyprus studio of a Helsinki game developer), both added. 5 not tech and 1 fund vehicle, judged by name; 41 with no findable web presence. Two of those 41 share their name with real app or game studios (HitApps, Kiss My Apps) but no Cyprus operation was found, so they stay `no_evidence`: a matching name alone is not evidence. After 200: 11 tech, so the estimate is ~278 (95%: 157–484). Applying the same rule to batch 1 removed KubeTEE AI (see above): 10 tech, estimate ~253 (95%: 138–453).
 
+Batch 5 (Dec 2026): sample s5, positions 201–250. 4 tech: Tototheo Digital Solutions, CPBROS Fintech and CBS IT Systems Cyprus (all already on the map) and Whiteski Digital (a small web studio in Deryneia), added. 7 not tech: four shops and arcades judged by name, two already reviewed, and CY.I.T., a non-profit technology association rather than a technology business. 39 with no findable web presence; OpenCV.ai Europe and BlockSafe Technologies share their names with real companies abroad but no Cyprus operation was found. After 250: 14 tech, estimate ~283 (95%: 170–464).
+
 The registry timeline (site charts, `metrics.json → timeline`) counts names, not activity. Naming fashions change: 1980s "electronics" firms were often shops. Recent cohorts look healthier partly because they have had less time to close. Closure spikes follow registry strike-off rounds, not market events.
 
 ## Known limitations

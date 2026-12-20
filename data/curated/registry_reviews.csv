@@ -199,6 +199,56 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 495617,C,2026-12-19,no_evidence,web_search,s4,,"No web presence found for the registered name (web search, Dec 2026)"
 496898,C,2026-12-19,no_evidence,web_search,s4,,"No web presence found for the registered name (web search, Dec 2026)"
 3796,O,2026-12-19,holding,name,s4,,"Foreign-registered investment vehicle (Cayman); ""AI"" is part of a fund series name, not a tech business"
+1888,B,2026-12-20,not_tech,name,s5,,Electrical appliance retailer
+17134,B,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+19897,B,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+31033,B,2026-12-20,not_tech,name,s5,,Gaming centre (arcade/internet cafe)
+34468,B,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+38981,B,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+43026,B,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+53232,B,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+54539,B,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+57338,B,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+59926,B,2026-12-20,not_tech,name,s5,,Electronics retail shop
+40128,C,2026-12-20,not_tech,name,s5,,Amusement arcade
+69755,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+149364,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+232157,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+263068,C,2026-12-20,tech,map_link,s5,,Already on the map (cbs-it-systems-cyprus)
+358012,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+358261,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+364822,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+370962,C,2026-12-20,not_tech,web_search,s5,https://www.imhbusiness.com/?p=43442,"Non-profit industry association for emerging technology (formerly Cyprus Blockchain Technologies), not a company that builds or sells technology"
+375617,C,2026-12-19,not_tech,name,s5,,Sport fishing
+382355,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+399594,C,2026-12-20,tech,map_link,s5,,"Already on the map, linked as a related entity (tototheo-maritime)"
+407093,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+432572,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+433366,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+435173,C,2026-12-20,no_evidence,web_search,s5,,"Shares its name with the consulting arm of an open-source computer-vision library, but no Cyprus operation was found; a matching name alone is not evidence"
+436483,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+449585,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+453704,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+456691,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+460451,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+460823,C,2026-12-20,no_evidence,web_search,s5,,"Shares its name with a US blockchain-security firm, but no Cyprus operation was found; a matching name alone is not evidence"
+465279,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+466543,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+471080,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+471112,C,2026-12-20,tech,directory,s5,https://techbehemoths.com/company/whiteski-digital-web-design,Small web design and development studio in Deryneia; listed on tech directories
+473181,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+474036,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+476081,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+476200,C,2026-12-20,tech,map_link,s5,,"Already on the map, linked as a related entity (cpbros)"
+483047,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+483211,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+487241,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+489615,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+492231,C,2026-12-19,not_tech,name,s5,,Family company named with initials A.I.
+493442,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+495830,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+496499,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
+496775,C,2026-12-20,no_evidence,web_search,s5,,"No web presence found for the registered name (web search, Dec 2026)"
 1869,B,2026-12-19,not_tech,name,,,"DIY retail shop (""do-it"")"
 14598,B,2026-12-19,not_tech,name,,,Maintenance/repair services
 15488,B,2026-12-19,not_tech,name,,,"Management services; ""A.I."" is initials"
@@ -282,7 +332,6 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 367367,C,2026-12-19,not_tech,name,,,"Landscaping (""dig it"")"
 367440,C,2026-12-19,not_tech,directory,,,"Productions company; ""IT"" is part of a phrase"
 374629,C,2026-12-19,not_tech,name,,,"Plant-scape (landscaping); ""M.A.I."" is initials"
-375617,C,2026-12-19,not_tech,name,,,Sport fishing
 376463,C,2026-12-19,not_tech,name,,,"Education institute; ""A.I.M.Y"" is initials"
 376544,C,2026-12-19,not_tech,name,,,"Phrase name (""make it extreme""); sports/events"
 376776,C,2026-12-19,not_tech,name,,,Enterprises named with initials F.A.I.G.
@@ -328,7 +377,6 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 489079,C,2026-12-19,not_tech,name,,,"Running/sports (""pace it"")"
 489685,C,2026-12-19,not_tech,name,,,"Investment company (""let it go invest"")"
 490104,C,2026-12-19,not_tech,name,,,Sports company
-492231,C,2026-12-19,not_tech,name,,,Family company named with initials A.I.
 492953,C,2026-12-19,not_tech,name,,,"Property developments; ""A.I"" is initials"
 493398,C,2026-12-19,not_tech,name,,,"Phrase name (""keep it simple"")"
 494910,C,2026-12-19,not_tech,name,,,"Phrase name (""it's all in"")"
