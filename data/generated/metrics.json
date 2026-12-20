@@ -28,27 +28,27 @@
    "definition": "Active registry entities whose current name contains a strong tech keyword. Upper-bound style count: many never trade, many are holding vehicles."
   },
   "registry_tech_named_operating_estimate": {
-   "value": 361,
+   "value": 392,
    "range_95": [
-    247,
-    522
+    279,
+    546
    ],
-   "sample_size": 350,
-   "sample_tech": 25,
+   "sample_size": 400,
+   "sample_tech": 31,
    "definition": "Estimated number of active strong tech-named registry entities that are operating tech employers, from a random sample (entities ordered by SHA-256 of 'cytm-sample-v1:' + registration number + type; batches review the next ones in that order). Range is a 95% Wilson interval. 'Operating' means public evidence of a tech business was found."
   },
   "registry_tech_named_microentity_estimate": {
    "value": 0,
    "range_95": [
     0,
-    55
+    48
    ],
-   "sample_size": 350,
+   "sample_size": 400,
    "sample_microentity": 0,
    "definition": "Same random sample: estimated number of active strong tech-named entities that are one-person tech businesses (contractor vehicles). Undercounted by design: the project does not search by officials' names, which is usually the only way to find them."
   },
   "registry_review_coverage": {
-   "value": 0.1373,
+   "value": 0.1458,
    "definition": "Share of active strong tech-named registry entities that have been reviewed: linked to a map company, excluded, or given a verdict in registry_reviews.csv."
   }
  },
@@ -60,9 +60,9 @@
   "needs_review": 77,
   "links_to_missing_entities": 0,
   "registry_reviews_by_verdict": {
-   "no_evidence": 293,
-   "not_tech": 138,
-   "tech": 93,
+   "no_evidence": 330,
+   "not_tech": 143,
+   "tech": 97,
    "holding": 6
   }
  },
