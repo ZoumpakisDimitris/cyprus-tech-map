@@ -53,16 +53,16 @@
   }
  },
  "coverage": {
-  "registry_linked_exact": 666,
-  "registry_linked_any": 823,
-  "registry_unmatched": 365,
+  "registry_linked_exact": 675,
+  "registry_linked_any": 835,
+  "registry_unmatched": 353,
   "hand_reviewed": 580,
   "needs_review": 77,
   "links_to_missing_entities": 0,
   "registry_reviews_by_verdict": {
    "no_evidence": 210,
    "not_tech": 135,
-   "tech": 79,
+   "tech": 83,
    "holding": 4
   }
  },
@@ -103,9 +103,9 @@
    "low": 83
   },
   "status_class_all_listed": {
-   "active": 749,
-   "unmatched": 365,
-   "at_risk": 55,
+   "active": 750,
+   "unmatched": 353,
+   "at_risk": 66,
    "closed": 18,
    "winding_up": 1
   }

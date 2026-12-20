@@ -1,8 +1,5 @@
 company_id,company,website,matched_on,registry_no,registry_type,registry_name,incorporated,registry_status
 3snet-cpa-network,3snet CPA Network,3snet.co,website,370495,C,3SNET LIMITED,2017-06-13,Struck off
-ad-tag-global-group,AD TAG Global Group,ad-tag.eu,website,478548,C,AD TAG CYPRUS 1 LTD,2025-07-25,Active
-ad-tag-global-group,AD TAG Global Group,ad-tag.eu,website,371207,C,AD TAG CYPRUS LTD,2017-07-06,Struck off
-ad-tag-global-group,AD TAG Global Group,ad-tag.eu,name,358984,C,AD TAG GLOBAL AD SOLUTIONS LTD,2016-08-10,Strike-off reminder letter sent
 affle,AFFLE,affle.com,name,471800,C,AFFLEO LTD,2025-02-26,Active
 almus,ALMUS,almus.app,name,218407,C,ALMUS INVESTMENTS LIMITED,2007-12-31,Dissolved (merger)
 almus,ALMUS,almus.app,name,22050,C,AL-MUSTAFA TRADING CO. LIMITED,1984-05-22,Struck off
@@ -45,7 +42,6 @@ fp-markets,FP Markets,fpmarkets.com,name,477486,C,FP MARKETS GLOBAL LTD,2025-07-
 freedom24,Freedom24,freedom24.com,name,485170,C,FREEDOM24 C LIMITED,2025-12-11,Active
 freedom24,Freedom24,freedom24.com,name,485173,C,FREEDOM24 P LIMITED,2025-12-11,Active
 freedom24,Freedom24,freedom24.com,name,469982,C,FREEDOM24 CHESS MASTERS LTD,2025-01-20,Active
-gettransfer-com,gettransfer.com,gettransfer.com,website,359294,C,GETTRANSFER LTD,2016-08-22,Strike-off reminder letter sent
 impact-digital-cy,Impact Digital CY,impact.cy,website,35844,B,IMPACTCLEAN,2011-01-26,Active
 impact-digital-cy,Impact Digital CY,impact.cy,website,117865,C,IMPACT BUSINESS SERVICES LIMITED,2001-01-29,Active
 impact-digital-cy,Impact Digital CY,impact.cy,website,12986,C,IMPACT/BBDO INTERNATIONAL LIMITED,1979-10-13,Active
@@ -59,7 +55,6 @@ kefir,KEFIR,kefirgames.com,name,343223,C,KEFIRO HOLDINGS LTD,2015-05-14,Struck o
 logicom-cloud,Logicom Cloud,cloud.logicom.net,website,489740,C,CLOUDABOUT LTD,2026-03-18,Active
 logicom-cloud,Logicom Cloud,cloud.logicom.net,website,425326,C,CLOUD ASCENT CY LTD,2021-09-07,Active
 logicom-cloud,Logicom Cloud,cloud.logicom.net,website,42833,B,CLOUDART ADVERTISING,2015-11-16,Active
-lopoca-gaming,Lopoca Gaming LTD,lopoca.com,website,267612,C,LOPOCA LTD,2010-05-17,Strike-off reminder letter sent
 markets-com,markets.com,markets.com,website,20659,B,MARKETSIGNS,2000-10-17,Active
 markets-com,markets.com,markets.com,website,456435,C,MARKETS ACT LIMITED,2024-02-15,Active
 markets-com,markets.com,markets.com,website,426661,C,MARKETSCOUT EUROPE LTD,2021-10-13,Active
@@ -77,13 +72,11 @@ nextlevel-is,nextlevel.is,nextlevel.is,website,55470,B,NEXT LEVEL DETAILING AUTO
 nextlevel-is,nextlevel.is,nextlevel.is,website,468404,C,NEXT LEVEL SOLUTIONS 1.U.P. LTD,2024-12-03,Active
 nextlevel-is,nextlevel.is,nextlevel.is,website,91031,C,NEXT LEVEL LIMITED,1997-12-03,Dissolved (voluntary liquidation)
 notix-games,notix.games,notix.games,website,461508,C,NOTIXPRO LTD,2024-06-17,Active
-obelisk-studio,Obelisk Studio,obeliskstd.com,name,453108,C,OBELISK STUDIOS (CY) LTD,2023-10-30,Strike-off notice published
 onelink-performance,Onelink Performance,onelink.blue,website,252664,C,ONELINK TRADING LIMITED,2009-07-21,Struck off
 onelink-performance,Onelink Performance,onelink.blue,website,244245,C,ONELINK SOLUTIONS LIMITED,2008-12-31,Strike-off notice published
 oneroyal,Oneroyal,oneroyal.com,name,436988,C,ONEROYAL SUPPORT LTD,2022-08-01,Active
 oneroyal,Oneroyal,oneroyal.com,name,408854,C,ONEROYAL FT SERVICES LTD,2020-04-28,Active
 payboutique,Payboutique,payboutique.com,name,284307,C,PAYBOUTIQUE P.S. LTD,2011-03-30,Struck off
-payello,Payello,payello.com,name,427151,C,PAYELLO EUROPE LTD,2021-10-26,Strike-off notice published
 playfood,Playfood,playfood.com,name,27199,B,PLAYFOOD SALESFORCE,2005-04-22,Active
 positive-group,Positive Group,positivehq.com,name,32434,B,POSITIVE EFFECT,2008-08-22,Active
 positive-group,Positive Group,positivehq.com,name,234217,C,POSITIVE ENERGY HOMES LTD,2008-07-21,Active
@@ -103,25 +96,17 @@ reform-digital,Reform Digital,reform.digital,website,358370,C,REFORMATION BREWER
 reform-digital,Reform Digital,reform.digital,website,322418,C,REFORMO LTD,2013-05-23,Struck off
 rewards,Rewards,rewards.app,name,269089,C,REWARDS CONCEPTS LTD,2010-06-17,Struck off
 rewards,Rewards,rewards.app,name,46802,C,REWARD SHIPPING LIMITED,1991-12-31,Struck off
-ruxbo-digital-agency,Ruxbo Digital Agency,ruxbo.com,website,408770,C,RUXBO LTD,2020-04-23,Strike-off reminder letter sent
-sevoyer,Sevoyer,sevoyer.com,name,440176,C,SEVOYER SERVICES LTD,2022-11-09,Strike-off reminder letter sent
 smartads,Smartads,leads.club,website,57308,B,LEADSGATE,2023-04-19,Active
 smartads,Smartads,leads.club,website,365598,C,LEADSHIP LTD,2017-01-31,Active
 smartads,Smartads,leads.club,website,474029,C,LEADS 4 SOLAR LTD,2025-04-14,Active
-softinent-solutions,Softinent Solutions,softinent.com,website,396833,C,SOFTINENT INTERNATIONAL LTD,2019-04-18,Strike-off reminder letter sent
 softone-technologies,Softone Technologies,softone.com.cy,website,175635,C,SOFTONE HOLDINGS LIMITED,2006-05-02,Struck off
 spectrum,Spectrum,spectrum.com.cy,name,55586,B,SPECTRUM.GAMES,2022-05-16,Active
 spectrum,Spectrum,spectrum.com.cy,name,452170,C,SPECTRUM GIS LTD,2023-10-06,Active
 spectrum,Spectrum,spectrum.com.cy,name,6189,C,SPECTRUM ENTERPRISES LIMITED,1973-12-20,Active
-stepico,Stepico,,name,394160,C,STEPICO GAMES LIMITED,2019-02-06,Strike-off reminder letter sent
 technique,Technique LTD,royalblueltd.com,name,30658,C,TECHNIQUES D΄AVANT GARDE (TAG) LIMITED,1987-10-29,Struck off
-tecomsa,Tecomsa,tecomsa.me,name,362165,C,TECOMSA TELECOMMUNICATIONS LTD,2016-11-08,Strike-off reminder letter sent
-tothemoon,Tothemoon,tothemoon.com,name,396658,C,TOTHEMOON DEVELOPMENT LTD,2019-04-15,Strike-off notice published
 traffic-bar,traffic.bar,traffic.bar,website,476138,C,TRAFFICJEDI LTD,2025-06-05,Active
 traffic-bar,traffic.bar,traffic.bar,website,438625,C,TRAFFICADSHUB LTD,2022-09-23,Active
 traffic-bar,traffic.bar,traffic.bar,website,415013,C,TRAFFICAKE LIMITED,2020-11-10,Active
-trilt-leading-trader,Trilt Leading Trader,trilt.com,website,473097,C,TRILTECH SOLUTIONS LTD,2025-03-27,Active
-trilt-leading-trader,Trilt Leading Trader,trilt.com,website,326137,C,TRILT LIMITED,2013-10-23,Strike-off reminder letter sent
 utopia-tech-corp,Utopia Tech Corp,utopia.tech,website,3876,B,UTOPIA TRADING AGENCY,1979-10-12,Active
 utopia-tech-corp,Utopia Tech Corp,utopia.tech,website,469389,C,UTOPIA LIVING CY LIMITED,2024-12-27,Active
 utopia-tech-corp,Utopia Tech Corp,utopia.tech,website,11061,B,UTOPIA HOLIDAY APARTMENTS,1991-06-19,Active
@@ -129,6 +114,3 @@ xplain,Xplain,xplain.co,name,34369,B,X PLAIN CONSULTANT,2009-12-07,Active
 zillion-games,Zillion Games,zillion.games,website,458471,C,ZILLIONZ LTD,2024-04-05,Active
 zillion-games,Zillion Games,zillion.games,website,476309,C,ZILLIONZ TRADING LTD,2025-06-08,Active
 zillion-games,Zillion Games,zillion.games,website,412151,C,ZILLION WHALES HQ LIMITED,2020-08-20,Active
-zorka-agency-influencer-and-performance-marketing-agency,Zorka.Agency Influencer And Performance Marketing Agency,zorka.agency,website,341489,C,ZORKA MOBI LTD,2015-03-12,Strike-off reminder letter sent
-zorka-agency-influencer-and-performance-marketing-agency,Zorka.Agency Influencer And Performance Marketing Agency,zorka.agency,website,315815,C,ZORKAN PROJECT LIMITED,2012-11-28,Struck off
-zorka-agency-influencer-and-performance-marketing-agency,Zorka.Agency Influencer And Performance Marketing Agency,zorka.agency,website,130626,C,ZORKAT CORPORATION LIMITED,2002-06-05,Struck off

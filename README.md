@@ -25,12 +25,12 @@ Column definitions: [`docs/SCHEMA.md`](docs/SCHEMA.md). How it was built and wha
 
 ## Headline numbers
 
-See `data/generated/metrics.json` for the current values. As of review batch 5, directory-match pass 2 and linking pass 1 (Dec 2026; registry data to 28 Oct 2026):
+See `data/generated/metrics.json` for the current values. As of review batch 5, directory-match pass 2 and linking passes 1–2 (Dec 2026; registry data to 28 Oct 2026):
 
 | Metric | Value | Meaning |
 |---|---|---|
 | Companies listed | 1,188 | All-time, excluding rows awaiting review |
-| Listed and not closed | 1,170 | Includes 365 not yet matched to the registry |
+| Listed and not closed | 1,170 | Includes 353 not yet matched to the registry |
 | Of those, tech employers | 1,086 | Evidence of a team; the main figure. One-person companies are counted separately |
 | Confirmed active | 609 | Exact legal-name match to an active entity: a **lower bound** |
 | Active tech-named registry entities | 5,056 | Strong tech keyword in the name: an **upper-bound style** count (many never trade) |
@@ -79,7 +79,7 @@ The last command prints the next registry entities to review in the random-sampl
 ## Help wanted
 
 1. **Review registry candidates.** 92% of active tech-named entities haven't been reviewed. Reviewing the next ones in the random-sample order narrows the estimate fastest. How to do it: [`CONTRIBUTING.md`](CONTRIBUTING.md).
-2. **Link unmatched companies.** 365 companies have no registry link. `reports/registry_suggestions.csv` has candidates.
+2. **Link unmatched companies.** 353 companies have no registry link. `reports/registry_suggestions.csv` has candidates.
 3. **Add missing companies**, with evidence. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Licence

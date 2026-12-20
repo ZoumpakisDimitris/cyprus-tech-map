@@ -339,6 +339,7 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 344672,C,2026-12-20,tech,directory,,https://www.crunchbase.com/organization/wisebits,"International IT group headquartered in Limassol, with teams in Cyprus, Spain and Canada"
 346566,C,2026-12-20,tech,directory,,https://www.devex.com/organizations/agilis-sa-statistics-and-informatics-99448,"Statistics and information-engineering consultancy for statistical offices and international organisations, with offices in Cyprus and Athens"
 354034,C,2026-12-20,tech,map_link,,,Already on the map (sofrosin)
+362165,C,2026-12-20,tech,map_link,,,Already on the map (tecomsa)
 364299,C,2026-12-20,tech,map_link,,,Already on the map (antelope)
 364361,C,2026-12-20,tech,map_link,,,Already on the map (softwarecy)
 367367,C,2026-12-19,not_tech,name,,,"Landscaping (""dig it"")"
@@ -356,7 +357,9 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 389898,C,2026-12-19,not_tech,name,,,"Phrase name (""it starts with you"")"
 391055,C,2026-12-20,tech,map_link,,,Already on the map (sonderads)
 392716,C,2026-12-19,not_tech,name,,,"Phrase name (""make it with meraki"")"
+394160,C,2026-12-20,tech,map_link,,,Already on the map (stepico)
 394172,C,2026-12-20,tech,map_link,,,Already on the map (murka)
+396833,C,2026-12-20,tech,map_link,,,Already on the map (softinent-solutions)
 401920,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/digital-marmalade-cy-ltd/,"Employer profile on kariera.com.cy, industry: Computer Science"
 402267,C,2026-12-19,not_tech,name,,,"Petroleum company; ""A.I"" is initials"
 402894,C,2026-12-20,tech,map_link,,,Already on the map (fountech)
@@ -375,6 +378,7 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 421569,C,2026-12-19,not_tech,directory,,,"Glass and metal works (Metalco), not tech"
 422716,C,2026-12-19,not_tech,name,,,"Grooming (""keep it handsome"")"
 426025,C,2026-12-20,tech,map_link,,,Already on the map (canary-labs)
+427151,C,2026-12-20,tech,map_link,,,Already on the map (payello)
 430065,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/datatorque-ltd/,"Employer profile on kariera.com.cy, industry: IT"
 430996,C,2026-12-19,not_tech,directory,,,Environmental consultancy (ergodotisi.com industry: Environment)
 432756,C,2026-12-20,tech,map_link,,,Already on the map (technorion)
