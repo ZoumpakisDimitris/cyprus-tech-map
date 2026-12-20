@@ -312,10 +312,13 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 58421,C,2026-12-19,not_tech,name,,,"Transport company; ""A.I."" is initials"
 68906,C,2026-12-19,not_tech,name,,,Consultancy named with initials R.A.I.; not a tech name
 121620,C,2026-12-19,not_tech,name,,,"Interior design studio; ""A.I."" is initials"
+129362,C,2026-12-20,tech,directory,,https://cy.linkedin.com/company/codeworks-ltd,"Payroll and HR software house (PayrollPlus), founded 2015"
 130271,C,2026-12-19,not_tech,name,,,"First aid (""A.I.D"")"
+130598,C,2026-12-20,tech,directory,,https://kariera.com.cy/employers/micropro-systems-ltd/,"Employer profile on kariera.com.cy, industry: Computer Science"
 134387,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/c-k-m-microsat-internet-technology-ltd/,"Employer profile on kariera.com.cy, industry: Computer Science"
 151636,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/e-c-s-e-soft-business-software/,"Employer profiles on kariera.com.cy (IT - Programming, Computer Science) and alpha.jobs"
 162372,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/aa-acenetworks-ltd/,"Employer profile on kariera.com.cy, industry: IT"
+167106,C,2026-12-20,tech,directory,,https://kariera.com.cy/employers/btms-cyprus-ltd/,"Accounting and business software developer; employer profile on kariera.com.cy, industry: IT; .NET developer job posts"
 177799,C,2026-12-19,tech,directory,,https://www.cyprusprofile.com/companies/rimes-technologies-cyprus-ltd,Listed on cyprusprofile.com: capital-markets data and software provider
 179262,C,2026-12-19,not_tech,name,,,Family company named with initials A.I.S.
 192044,C,2026-12-19,not_tech,name,,,"Blinds manufacturer/retailer; ""G.A.I."" is initials"
@@ -329,6 +332,8 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 326373,C,2026-12-19,not_tech,name,,,Company named with initials P.A.I.
 327999,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/navarino-technology-cy-ltd/,"Employer profile on kariera.com.cy, industries: IT - Programming, Shipping"
 328428,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/cytechnology-ltd/,"Employer profile on kariera.com.cy, industry: Computer Science"
+344672,C,2026-12-20,tech,directory,,https://www.crunchbase.com/organization/wisebits,"International IT group headquartered in Limassol, with teams in Cyprus, Spain and Canada"
+346566,C,2026-12-20,tech,directory,,https://www.devex.com/organizations/agilis-sa-statistics-and-informatics-99448,"Statistics and information-engineering consultancy for statistical offices and international organisations, with offices in Cyprus and Athens"
 367367,C,2026-12-19,not_tech,name,,,"Landscaping (""dig it"")"
 367440,C,2026-12-19,not_tech,directory,,,"Productions company; ""IT"" is part of a phrase"
 374629,C,2026-12-19,not_tech,name,,,"Plant-scape (landscaping); ""M.A.I."" is initials"
@@ -338,6 +343,7 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 383604,C,2026-12-19,not_tech,name,,,Ice cream rolls
 383796,C,2026-12-19,tech,github,,https://github.com/WIT-IT-Solutions-Ltd,GitHub organisation under the registered name
 384100,C,2026-12-19,not_tech,name,,,"Technical education institute; ""A.I.T.E."" is initials"
+384880,C,2026-12-20,tech,directory,,https://www.cbn.com.cy/article/132647,Laboratory automation and robotics for the life sciences; product development funded by the Research and Innovation Foundation
 389898,C,2026-12-19,not_tech,name,,,"Phrase name (""it starts with you"")"
 392716,C,2026-12-19,not_tech,name,,,"Phrase name (""make it with meraki"")"
 401920,C,2026-12-19,tech,directory,,https://kariera.com.cy/employers/digital-marmalade-cy-ltd/,"Employer profile on kariera.com.cy, industry: Computer Science"
@@ -355,6 +361,7 @@ registry_no,registry_type,reviewed,verdict,method,sample,url,note
 434999,C,2026-12-19,not_tech,name,,,Marzipan/confectionery
 438993,C,2026-12-19,not_tech,name,,,"English-language private institute; ""A.I."" is initials"
 440025,C,2026-12-19,not_tech,name,,,"Initials A.I.; ""greenfield solution"" (non-tech)"
+440148,C,2026-12-20,tech,directory,,https://kariera.com.cy/employers/ponytech-ltd/,Employer profile on kariera.com.cy as a software developer; games company in Limassol
 441764,C,2026-12-19,not_tech,name,,,"Phrase name (""you name it"")"
 443394,C,2026-12-19,not_tech,name,,,Triathlon centre
 443505,C,2026-12-19,not_tech,name,,,"Enterprises; ""A.I"" is initials"

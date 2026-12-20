@@ -25,14 +25,14 @@ Column definitions: [`docs/SCHEMA.md`](docs/SCHEMA.md). How it was built and wha
 
 ## Headline numbers
 
-See `data/generated/metrics.json` for the current values. As of review batch 5 (Dec 2026; registry data to 28 Oct 2026):
+See `data/generated/metrics.json` for the current values. As of review batch 5 and directory-match pass 2 (Dec 2026; registry data to 28 Oct 2026):
 
 | Metric | Value | Meaning |
 |---|---|---|
-| Companies listed | 1,166 | All-time, excluding rows awaiting review |
-| Listed and not closed | 1,148 | Includes 465 not yet matched to the registry |
-| Of those, tech employers | 1,068 | Evidence of a team; the main figure. One-person companies are counted separately |
-| Confirmed active | 512 | Exact legal-name match to an active entity: a **lower bound** |
+| Companies listed | 1,190 | All-time, excluding rows awaiting review |
+| Listed and not closed | 1,172 | Includes 466 not yet matched to the registry |
+| Of those, tech employers | 1,087 | Evidence of a team; the main figure. One-person companies are counted separately |
+| Confirmed active | 532 | Exact legal-name match to an active entity: a **lower bound** |
 | Active tech-named registry entities | 5,056 | Strong tech keyword in the name: an **upper-bound style** count (many never trade) |
 | Of those, operating tech employers (estimate) | ~283 (95%: 170–464) | Random sample of 250 reviewed so far. 210 of the 250 had no findable public presence at all |
 | Of those, reviewed | 11.4% | See "Help wanted" |
@@ -79,7 +79,7 @@ The last command prints the next registry entities to review in the random-sampl
 ## Help wanted
 
 1. **Review registry candidates.** 92% of active tech-named entities haven't been reviewed. Reviewing the next ones in the random-sample order narrows the estimate fastest. How to do it: [`CONTRIBUTING.md`](CONTRIBUTING.md).
-2. **Link unmatched companies.** 465 companies have no registry link. `reports/registry_suggestions.csv` has candidates.
+2. **Link unmatched companies.** 466 companies have no registry link. `reports/registry_suggestions.csv` has candidates.
 3. **Add missing companies**, with evidence. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Licence
